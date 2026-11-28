@@ -1,35 +1,49 @@
 {
- "window": "Nov 20, 2026 – Nov 26, 2026",
+ "window": "Nov 21, 2026 – Nov 27, 2026",
  "top20": [
   "pingdotgg/t3code",
-  "elementalsouls/Claude-BugHunter",
   "stablyai/orca",
-  "BaaRai/ARTEX",
+  "elementalsouls/Claude-BugHunter",
   "morluto/rea",
+  "BaaRai/ARTEX",
   "xcl-dev/xcl",
   "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
   "obra/superpowers",
+  "XiaoYouChR/Ghost-Downloader-3",
   "HKUDS/CLI-Anything",
   "mattpocock/skills",
   "zhouxiaoka/autoclip",
   "storytold/craft-anything",
   "cathrynlavery/diagram-design",
-  "mvanhorn/last30days-skill",
   "mjmirza/app-store-compliance",
-  "erkamyaman/rust-anything",
-  "jingyaogong/minimind",
+  "mvanhorn/last30days-skill",
   "DietrichGebert/ponytail",
-  "debpalash/VoiceStudio"
+  "jingyaogong/minimind",
+  "affaan-m/ECC",
+  "heygen-com/hyperframes"
  ],
  "top5": [
   "pingdotgg/t3code",
-  "elementalsouls/Claude-BugHunter",
   "stablyai/orca",
-  "BaaRai/ARTEX",
-  "morluto/rea"
+  "elementalsouls/Claude-BugHunter",
+  "morluto/rea",
+  "BaaRai/ARTEX"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #20 heygen-com/hyperframes（+4,169 ★）",
+   "link": "https://github.com/heygen-com/hyperframes",
+   "guid": "Nov 21, 2026 – Nov 27, 2026|new|heygen-com/hyperframes",
+   "pubDate": "Sat, 28 Nov 2026 21:07:05 +0000",
+   "desc": "统计窗口：Nov 21, 2026 – Nov 27, 2026<br>当前排名：#20<br>统计期内新增星：+4,169<br>总星数：91,400<br><a href='https://www.star-history.com/#heygen-com/hyperframes&amp;Date'>Star History 曲线</a> · <a href='https://github.com/heygen-com/hyperframes'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 affaan-m/ECC（+4,310 ★）",
+   "link": "https://github.com/affaan-m/ECC",
+   "guid": "Nov 21, 2026 – Nov 27, 2026|new|affaan-m/ECC",
+   "pubDate": "Sat, 28 Nov 2026 21:07:05 +0000",
+   "desc": "统计窗口：Nov 21, 2026 – Nov 27, 2026<br>当前排名：#19<br>统计期内新增星：+4,310<br>总星数：311,717<br><a href='https://www.star-history.com/#affaan-m/ECC&amp;Date'>Star History 曲线</a> · <a href='https://github.com/affaan-m/ECC'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #19 DietrichGebert/ponytail（+4,633 ★）",
    "link": "https://github.com/DietrichGebert/ponytail",
@@ -715,24 +729,11 @@
    "guid": "Oct 15, 2026 – Oct 21, 2026|new|Graphify-Labs/graphify",
    "pubDate": "Thu, 22 Oct 2026 18:03:40 +0000",
    "desc": "统计窗口：Oct 15, 2026 – Oct 21, 2026<br>当前排名：#20<br>统计期内新增星：+5,526<br>总星数：131,062<br><a href='https://www.star-history.com/#Graphify-Labs/graphify&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Graphify-Labs/graphify'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #4 MadsLorentzen/ai-job-search｜前5：rea +133,434 / harness2 +16,085 / VoiceStudio +15,318 / ai-job-search +14,869 / photocraft +11,317",
-   "link": "https://github.com/MadsLorentzen/ai-job-search",
-   "guid": "Oct 14, 2026 – Oct 20, 2026|top5|MadsLorentzen/ai-job-search",
-   "pubDate": "Wed, 21 Oct 2026 18:08:55 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +133,434 ★<br>#2 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +16,085 ★<br>#3 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +15,318 ★<br>#4 <a href='https://github.com/MadsLorentzen/ai-job-search'>MadsLorentzen/ai-job-search</a> +14,869 ★ ← 新进<br>#5 <a href='https://github.com/storytold/photocraft'>storytold/photocraft</a> +11,317 ★<br><br>统计窗口：Oct 14, 2026 – Oct 20, 2026<br>当前排名：#4<br>统计期内新增星：+14,869<br>总星数：62,397<br><a href='https://www.star-history.com/#MadsLorentzen/ai-job-search&amp;Date'>Star History 曲线</a> · <a href='https://github.com/MadsLorentzen/ai-job-search'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #2 google-research/harness2｜前5：rea +133,434 / harness2 +16,085 / VoiceStudio +15,318 / ai-job-search +14,869 / photocraft +11,317",
-   "link": "https://github.com/google-research/harness2",
-   "guid": "Oct 14, 2026 – Oct 20, 2026|top5|google-research/harness2",
-   "pubDate": "Wed, 21 Oct 2026 18:08:55 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +133,434 ★<br>#2 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +16,085 ★ ← 新进<br>#3 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +15,318 ★<br>#4 <a href='https://github.com/MadsLorentzen/ai-job-search'>MadsLorentzen/ai-job-search</a> +14,869 ★<br>#5 <a href='https://github.com/storytold/photocraft'>storytold/photocraft</a> +11,317 ★<br><br>统计窗口：Oct 14, 2026 – Oct 20, 2026<br>当前排名：#2<br>统计期内新增星：+16,085<br>总星数：16,757<br><a href='https://www.star-history.com/#google-research/harness2&amp;Date'>Star History 曲线</a> · <a href='https://github.com/google-research/harness2'>GitHub</a>"
   }
  ],
- "source_hash": "7cd4e86da89f45a110beb188bf8f9ff60028a9464661c423cc1f7eda05ed7873",
+ "source_hash": "4aca10e47152f57d6b69cd2cdbd441211a92d043c07278e8afb697fbaf714a80",
  "window_guids": [
-  "Nov 20, 2026 – Nov 26, 2026|new|DietrichGebert/ponytail"
+  "Nov 21, 2026 – Nov 27, 2026|new|affaan-m/ECC",
+  "Nov 21, 2026 – Nov 27, 2026|new|heygen-com/hyperframes"
  ]
 }
