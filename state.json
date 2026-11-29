@@ -1,6 +1,7 @@
 {
- "window": "Nov 21, 2026 – Nov 27, 2026",
+ "window": "Nov 22, 2026 – Nov 28, 2026",
  "top20": [
+  "Marvisak/VIctory",
   "pingdotgg/t3code",
   "stablyai/orca",
   "elementalsouls/Claude-BugHunter",
@@ -13,23 +14,36 @@
   "HKUDS/CLI-Anything",
   "mattpocock/skills",
   "zhouxiaoka/autoclip",
-  "storytold/craft-anything",
-  "cathrynlavery/diagram-design",
   "mjmirza/app-store-compliance",
+  "cathrynlavery/diagram-design",
   "mvanhorn/last30days-skill",
+  "storytold/craft-anything",
   "DietrichGebert/ponytail",
   "jingyaogong/minimind",
-  "affaan-m/ECC",
   "heygen-com/hyperframes"
  ],
  "top5": [
+  "Marvisak/VIctory",
   "pingdotgg/t3code",
   "stablyai/orca",
   "elementalsouls/Claude-BugHunter",
-  "morluto/rea",
-  "BaaRai/ARTEX"
+  "morluto/rea"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #1 Marvisak/VIctory｜前5：VIctory +14,202 / t3code +13,575 / orca +12,108 / Claude-BugHunter +11,230 / rea +9,815",
+   "link": "https://github.com/Marvisak/VIctory",
+   "guid": "Nov 22, 2026 – Nov 28, 2026|top5|Marvisak/VIctory",
+   "pubDate": "Sun, 29 Nov 2026 21:24:00 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/Marvisak/VIctory'>Marvisak/VIctory</a> +14,202 ★ ← 新进<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +13,575 ★<br>#3 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +12,108 ★<br>#4 <a href='https://github.com/elementalsouls/Claude-BugHunter'>elementalsouls/Claude-BugHunter</a> +11,230 ★<br>#5 <a href='https://github.com/morluto/rea'>morluto/rea</a> +9,815 ★<br><br>统计窗口：Nov 22, 2026 – Nov 28, 2026<br>当前排名：#1<br>统计期内新增星：+14,202<br>总星数：14,318<br><a href='https://www.star-history.com/#Marvisak/VIctory&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Marvisak/VIctory'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #1 Marvisak/VIctory（+14,202 ★）",
+   "link": "https://github.com/Marvisak/VIctory",
+   "guid": "Nov 22, 2026 – Nov 28, 2026|new|Marvisak/VIctory",
+   "pubDate": "Sun, 29 Nov 2026 21:24:00 +0000",
+   "desc": "统计窗口：Nov 22, 2026 – Nov 28, 2026<br>当前排名：#1<br>统计期内新增星：+14,202<br>总星数：14,318<br><a href='https://www.star-history.com/#Marvisak/VIctory&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Marvisak/VIctory'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 heygen-com/hyperframes（+4,169 ★）",
    "link": "https://github.com/heygen-com/hyperframes",
@@ -715,25 +729,11 @@
    "guid": "Oct 16, 2026 – Oct 22, 2026|new|YuJunZhiXue/dsh-purge",
    "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
    "desc": "统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#20<br>统计期内新增星：+5,271<br>总星数：6,772<br><a href='https://www.star-history.com/#YuJunZhiXue/dsh-purge&amp;Date'>Star History 曲线</a> · <a href='https://github.com/YuJunZhiXue/dsh-purge'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #3 ai-job-search-dev/ai-job-search（+16,185 ★）",
-   "link": "https://github.com/ai-job-search-dev/ai-job-search",
-   "guid": "Oct 16, 2026 – Oct 22, 2026|new|ai-job-search-dev/ai-job-search",
-   "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
-   "desc": "统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#3<br>统计期内新增星：+16,185<br>总星数：63,888<br><a href='https://www.star-history.com/#ai-job-search-dev/ai-job-search&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ai-job-search-dev/ai-job-search'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 Graphify-Labs/graphify（+5,526 ★）",
-   "link": "https://github.com/Graphify-Labs/graphify",
-   "guid": "Oct 15, 2026 – Oct 21, 2026|new|Graphify-Labs/graphify",
-   "pubDate": "Thu, 22 Oct 2026 18:03:40 +0000",
-   "desc": "统计窗口：Oct 15, 2026 – Oct 21, 2026<br>当前排名：#20<br>统计期内新增星：+5,526<br>总星数：131,062<br><a href='https://www.star-history.com/#Graphify-Labs/graphify&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Graphify-Labs/graphify'>GitHub</a>"
   }
  ],
- "source_hash": "4aca10e47152f57d6b69cd2cdbd441211a92d043c07278e8afb697fbaf714a80",
+ "source_hash": "63680deb789853a9b8432991f71c025674f714e5be4dc0d0d57bdb633e82104d",
  "window_guids": [
-  "Nov 21, 2026 – Nov 27, 2026|new|affaan-m/ECC",
-  "Nov 21, 2026 – Nov 27, 2026|new|heygen-com/hyperframes"
+  "Nov 22, 2026 – Nov 28, 2026|new|Marvisak/VIctory",
+  "Nov 22, 2026 – Nov 28, 2026|top5|Marvisak/VIctory"
  ]
 }
