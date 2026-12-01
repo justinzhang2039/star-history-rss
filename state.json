@@ -1,35 +1,42 @@
 {
- "window": "Nov 22, 2026 – Nov 28, 2026",
+ "window": "Nov 23, 2026 – Nov 29, 2026",
  "top20": [
   "Marvisak/VIctory",
-  "pingdotgg/t3code",
   "stablyai/orca",
+  "pingdotgg/t3code",
   "elementalsouls/Claude-BugHunter",
   "morluto/rea",
   "BaaRai/ARTEX",
   "xcl-dev/xcl",
-  "firecrawl/firecrawl",
   "obra/superpowers",
+  "firecrawl/firecrawl",
   "XiaoYouChR/Ghost-Downloader-3",
   "HKUDS/CLI-Anything",
+  "cathrynlavery/diagram-design",
   "mattpocock/skills",
   "zhouxiaoka/autoclip",
   "mjmirza/app-store-compliance",
-  "cathrynlavery/diagram-design",
   "mvanhorn/last30days-skill",
-  "storytold/craft-anything",
   "DietrichGebert/ponytail",
-  "jingyaogong/minimind",
-  "heygen-com/hyperframes"
+  "heygen-com/hyperframes",
+  "storytold/craft-anything",
+  "togg53192-cmd/jailbreaks"
  ],
  "top5": [
   "Marvisak/VIctory",
-  "pingdotgg/t3code",
   "stablyai/orca",
+  "pingdotgg/t3code",
   "elementalsouls/Claude-BugHunter",
   "morluto/rea"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #20 togg53192-cmd/jailbreaks（+4,311 ★）",
+   "link": "https://github.com/togg53192-cmd/jailbreaks",
+   "guid": "Nov 23, 2026 – Nov 29, 2026|new|togg53192-cmd/jailbreaks",
+   "pubDate": "Tue, 01 Dec 2026 04:00:31 +0000",
+   "desc": "统计窗口：Nov 23, 2026 – Nov 29, 2026<br>当前排名：#20<br>统计期内新增星：+4,311<br>总星数：23,951<br><a href='https://www.star-history.com/#togg53192-cmd/jailbreaks&amp;Date'>Star History 曲线</a> · <a href='https://github.com/togg53192-cmd/jailbreaks'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #1 Marvisak/VIctory｜前5：VIctory +14,202 / t3code +13,575 / orca +12,108 / Claude-BugHunter +11,230 / rea +9,815",
    "link": "https://github.com/Marvisak/VIctory",
@@ -722,18 +729,10 @@
    "guid": "Oct 16, 2026 – Oct 22, 2026|top5|ai-job-search-dev/ai-job-search",
    "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +91,729 ★<br>#2 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +18,068 ★<br>#3 <a href='https://github.com/ai-job-search-dev/ai-job-search'>ai-job-search-dev/ai-job-search</a> +16,185 ★ ← 新进<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,625 ★<br>#5 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +10,274 ★<br><br>统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#3<br>统计期内新增星：+16,185<br>总星数：63,888<br><a href='https://www.star-history.com/#ai-job-search-dev/ai-job-search&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ai-job-search-dev/ai-job-search'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 YuJunZhiXue/dsh-purge（+5,271 ★）",
-   "link": "https://github.com/YuJunZhiXue/dsh-purge",
-   "guid": "Oct 16, 2026 – Oct 22, 2026|new|YuJunZhiXue/dsh-purge",
-   "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
-   "desc": "统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#20<br>统计期内新增星：+5,271<br>总星数：6,772<br><a href='https://www.star-history.com/#YuJunZhiXue/dsh-purge&amp;Date'>Star History 曲线</a> · <a href='https://github.com/YuJunZhiXue/dsh-purge'>GitHub</a>"
   }
  ],
- "source_hash": "63680deb789853a9b8432991f71c025674f714e5be4dc0d0d57bdb633e82104d",
+ "source_hash": "7efb49c970da2701159dabfdf4ef2a9e1da3d43bdfcd8e2a4a9a903db305e346",
  "window_guids": [
-  "Nov 22, 2026 – Nov 28, 2026|new|Marvisak/VIctory",
-  "Nov 22, 2026 – Nov 28, 2026|top5|Marvisak/VIctory"
+  "Nov 23, 2026 – Nov 29, 2026|new|togg53192-cmd/jailbreaks"
  ]
 }
