@@ -1,35 +1,70 @@
 {
- "window": "Nov 23, 2026 – Nov 29, 2026",
+ "window": "Nov 26, 2026 – Dec 2, 2026",
  "top20": [
-  "Marvisak/VIctory",
   "stablyai/orca",
-  "pingdotgg/t3code",
   "elementalsouls/Claude-BugHunter",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "xcl-dev/xcl",
+  "pingdotgg/t3code",
   "obra/superpowers",
+  "QuixiAI/nvdriver",
   "firecrawl/firecrawl",
   "XiaoYouChR/Ghost-Downloader-3",
-  "HKUDS/CLI-Anything",
-  "cathrynlavery/diagram-design",
   "mattpocock/skills",
-  "zhouxiaoka/autoclip",
-  "mjmirza/app-store-compliance",
-  "mvanhorn/last30days-skill",
   "DietrichGebert/ponytail",
+  "affaan-m/ECC",
+  "cathrynlavery/diagram-design",
+  "zhouxiaoka/autoclip",
   "heygen-com/hyperframes",
-  "storytold/craft-anything",
-  "togg53192-cmd/jailbreaks"
+  "mvanhorn/last30days-skill",
+  "Nutlope/hallmark",
+  "HKUDS/CLI-Anything",
+  "pbakaus/impeccable",
+  "mjmirza/app-store-compliance"
  ],
  "top5": [
-  "Marvisak/VIctory",
   "stablyai/orca",
-  "pingdotgg/t3code",
   "elementalsouls/Claude-BugHunter",
-  "morluto/rea"
+  "morluto/rea",
+  "BaaRai/ARTEX",
+  "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #4 BaaRai/ARTEX｜前5：orca +14,023 / Claude-BugHunter +10,218 / rea +9,366 / ARTEX +9,142 / t3code +8,271",
+   "link": "https://github.com/BaaRai/ARTEX",
+   "guid": "Nov 26, 2026 – Dec 2, 2026|top5|BaaRai/ARTEX",
+   "pubDate": "Thu, 03 Dec 2026 15:57:41 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +14,023 ★<br>#2 <a href='https://github.com/elementalsouls/Claude-BugHunter'>elementalsouls/Claude-BugHunter</a> +10,218 ★<br>#3 <a href='https://github.com/morluto/rea'>morluto/rea</a> +9,366 ★<br>#4 <a href='https://github.com/BaaRai/ARTEX'>BaaRai/ARTEX</a> +9,142 ★ ← 新进<br>#5 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,271 ★<br><br>统计窗口：Nov 26, 2026 – Dec 2, 2026<br>当前排名：#4<br>统计期内新增星：+9,142<br>总星数：26,885<br><a href='https://www.star-history.com/#BaaRai/ARTEX&amp;Date'>Star History 曲线</a> · <a href='https://github.com/BaaRai/ARTEX'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 pbakaus/impeccable（+4,167 ★）",
+   "link": "https://github.com/pbakaus/impeccable",
+   "guid": "Nov 26, 2026 – Dec 2, 2026|new|pbakaus/impeccable",
+   "pubDate": "Thu, 03 Dec 2026 15:57:41 +0000",
+   "desc": "统计窗口：Nov 26, 2026 – Dec 2, 2026<br>当前排名：#19<br>统计期内新增星：+4,167<br>总星数：119,535<br><a href='https://www.star-history.com/#pbakaus/impeccable&amp;Date'>Star History 曲线</a> · <a href='https://github.com/pbakaus/impeccable'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #17 Nutlope/hallmark（+4,457 ★）",
+   "link": "https://github.com/Nutlope/hallmark",
+   "guid": "Nov 26, 2026 – Dec 2, 2026|new|Nutlope/hallmark",
+   "pubDate": "Thu, 03 Dec 2026 15:57:41 +0000",
+   "desc": "统计窗口：Nov 26, 2026 – Dec 2, 2026<br>当前排名：#17<br>统计期内新增星：+4,457<br>总星数：63,566<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #12 affaan-m/ECC（+4,912 ★）",
+   "link": "https://github.com/affaan-m/ECC",
+   "guid": "Nov 26, 2026 – Dec 2, 2026|new|affaan-m/ECC",
+   "pubDate": "Thu, 03 Dec 2026 15:57:41 +0000",
+   "desc": "统计窗口：Nov 26, 2026 – Dec 2, 2026<br>当前排名：#12<br>统计期内新增星：+4,912<br>总星数：313,609<br><a href='https://www.star-history.com/#affaan-m/ECC&amp;Date'>Star History 曲线</a> · <a href='https://github.com/affaan-m/ECC'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #7 QuixiAI/nvdriver（+5,868 ★）",
+   "link": "https://github.com/QuixiAI/nvdriver",
+   "guid": "Nov 26, 2026 – Dec 2, 2026|new|QuixiAI/nvdriver",
+   "pubDate": "Thu, 03 Dec 2026 15:57:41 +0000",
+   "desc": "统计窗口：Nov 26, 2026 – Dec 2, 2026<br>当前排名：#7<br>统计期内新增星：+5,868<br>总星数：4,066<br><a href='https://www.star-history.com/#QuixiAI/nvdriver&amp;Date'>Star History 曲线</a> · <a href='https://github.com/QuixiAI/nvdriver'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 togg53192-cmd/jailbreaks（+4,311 ★）",
    "link": "https://github.com/togg53192-cmd/jailbreaks",
@@ -694,45 +729,14 @@
    "guid": "Oct 19, 2026 – Oct 25, 2026|top5|peach-mitao/peach",
    "pubDate": "Mon, 26 Oct 2026 19:26:39 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +60,520 ★<br>#2 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +16,234 ★<br>#3 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +11,714 ★<br>#4 <a href='https://github.com/ai-job-search-dev/ai-job-search'>ai-job-search-dev/ai-job-search</a> +11,705 ★<br>#5 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +11,634 ★ ← 新进<br><br>统计窗口：Oct 19, 2026 – Oct 25, 2026<br>当前排名：#5<br>统计期内新增星：+11,634<br>总星数：12,087<br><a href='https://www.star-history.com/#peach-mitao/peach&amp;Date'>Star History 曲线</a> · <a href='https://github.com/peach-mitao/peach'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #19 pbakaus/impeccable（+5,426 ★）",
-   "link": "https://github.com/pbakaus/impeccable",
-   "guid": "Oct 19, 2026 – Oct 25, 2026|new|pbakaus/impeccable",
-   "pubDate": "Mon, 26 Oct 2026 19:26:39 +0000",
-   "desc": "统计窗口：Oct 19, 2026 – Oct 25, 2026<br>当前排名：#19<br>统计期内新增星：+5,426<br>总星数：88,703<br><a href='https://www.star-history.com/#pbakaus/impeccable&amp;Date'>Star History 曲线</a> · <a href='https://github.com/pbakaus/impeccable'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #15 ifixai-ai/iFixAi（+5,554 ★）",
-   "link": "https://github.com/ifixai-ai/iFixAi",
-   "guid": "Oct 19, 2026 – Oct 25, 2026|new|ifixai-ai/iFixAi",
-   "pubDate": "Mon, 26 Oct 2026 19:26:39 +0000",
-   "desc": "统计窗口：Oct 19, 2026 – Oct 25, 2026<br>当前排名：#15<br>统计期内新增星：+5,554<br>总星数：34,852<br><a href='https://www.star-history.com/#ifixai-ai/iFixAi&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ifixai-ai/iFixAi'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #8 peach-mitao/peach（+9,263 ★）",
-   "link": "https://github.com/peach-mitao/peach",
-   "guid": "Oct 17, 2026 – Oct 23, 2026|new|peach-mitao/peach",
-   "pubDate": "Sat, 24 Oct 2026 16:45:02 +0000",
-   "desc": "统计窗口：Oct 17, 2026 – Oct 23, 2026<br>当前排名：#8<br>统计期内新增星：+9,263<br>总星数：10,196<br><a href='https://www.star-history.com/#peach-mitao/peach&amp;Date'>Star History 曲线</a> · <a href='https://github.com/peach-mitao/peach'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 cloudflare/security-audit-skill｜前5：rea +91,729 / harness2 +18,068 / ai-job-search +16,185 / VoiceStudio +12,625 / security-audit-skill +10,274",
-   "link": "https://github.com/cloudflare/security-audit-skill",
-   "guid": "Oct 16, 2026 – Oct 22, 2026|top5|cloudflare/security-audit-skill",
-   "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +91,729 ★<br>#2 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +18,068 ★<br>#3 <a href='https://github.com/ai-job-search-dev/ai-job-search'>ai-job-search-dev/ai-job-search</a> +16,185 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,625 ★<br>#5 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +10,274 ★ ← 新进<br><br>统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#5<br>统计期内新增星：+10,274<br>总星数：41,056<br><a href='https://www.star-history.com/#cloudflare/security-audit-skill&amp;Date'>Star History 曲线</a> · <a href='https://github.com/cloudflare/security-audit-skill'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #3 ai-job-search-dev/ai-job-search｜前5：rea +91,729 / harness2 +18,068 / ai-job-search +16,185 / VoiceStudio +12,625 / security-audit-skill +10,274",
-   "link": "https://github.com/ai-job-search-dev/ai-job-search",
-   "guid": "Oct 16, 2026 – Oct 22, 2026|top5|ai-job-search-dev/ai-job-search",
-   "pubDate": "Fri, 23 Oct 2026 17:55:14 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +91,729 ★<br>#2 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +18,068 ★<br>#3 <a href='https://github.com/ai-job-search-dev/ai-job-search'>ai-job-search-dev/ai-job-search</a> +16,185 ★ ← 新进<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,625 ★<br>#5 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +10,274 ★<br><br>统计窗口：Oct 16, 2026 – Oct 22, 2026<br>当前排名：#3<br>统计期内新增星：+16,185<br>总星数：63,888<br><a href='https://www.star-history.com/#ai-job-search-dev/ai-job-search&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ai-job-search-dev/ai-job-search'>GitHub</a>"
   }
  ],
- "source_hash": "df8e45bc3095481278297f9bf172b16ab019e41581a8e881888c152b08bc87c4",
+ "source_hash": "ec31cfecc0201c8994583f2872c3a5aac9637cf4e55ae65d58702c2cf0b81c5c",
  "window_guids": [
-  "Nov 23, 2026 – Nov 29, 2026|new|togg53192-cmd/jailbreaks"
+  "Nov 26, 2026 – Dec 2, 2026|new|Nutlope/hallmark",
+  "Nov 26, 2026 – Dec 2, 2026|new|QuixiAI/nvdriver",
+  "Nov 26, 2026 – Dec 2, 2026|new|affaan-m/ECC",
+  "Nov 26, 2026 – Dec 2, 2026|new|pbakaus/impeccable",
+  "Nov 26, 2026 – Dec 2, 2026|top5|BaaRai/ARTEX"
  ]
 }
