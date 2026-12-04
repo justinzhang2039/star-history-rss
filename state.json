@@ -1,26 +1,26 @@
 {
- "window": "Nov 26, 2026 – Dec 2, 2026",
+ "window": "Nov 27, 2026 – Dec 3, 2026",
  "top20": [
   "stablyai/orca",
   "elementalsouls/Claude-BugHunter",
   "morluto/rea",
   "BaaRai/ARTEX",
   "pingdotgg/t3code",
+  "nvdriver/nvdriver",
   "obra/superpowers",
-  "QuixiAI/nvdriver",
   "firecrawl/firecrawl",
-  "XiaoYouChR/Ghost-Downloader-3",
   "mattpocock/skills",
+  "XiaoYouChR/Ghost-Downloader-3",
   "DietrichGebert/ponytail",
   "affaan-m/ECC",
   "cathrynlavery/diagram-design",
+  "Nutlope/hallmark",
   "zhouxiaoka/autoclip",
   "heygen-com/hyperframes",
   "mvanhorn/last30days-skill",
-  "Nutlope/hallmark",
   "HKUDS/CLI-Anything",
   "pbakaus/impeccable",
-  "mjmirza/app-store-compliance"
+  "storytold/craft-anything"
  ],
  "top5": [
   "stablyai/orca",
@@ -30,6 +30,20 @@
   "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #20 storytold/craft-anything（+4,067 ★）",
+   "link": "https://github.com/storytold/craft-anything",
+   "guid": "Nov 27, 2026 – Dec 3, 2026|new|storytold/craft-anything",
+   "pubDate": "Fri, 04 Dec 2026 21:32:05 +0000",
+   "desc": "统计窗口：Nov 27, 2026 – Dec 3, 2026<br>当前排名：#20<br>统计期内新增星：+4,067<br>总星数：48,517<br><a href='https://www.star-history.com/#storytold/craft-anything&amp;Date'>Star History 曲线</a> · <a href='https://github.com/storytold/craft-anything'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #6 nvdriver/nvdriver（+6,431 ★）",
+   "link": "https://github.com/nvdriver/nvdriver",
+   "guid": "Nov 27, 2026 – Dec 3, 2026|new|nvdriver/nvdriver",
+   "pubDate": "Fri, 04 Dec 2026 21:32:05 +0000",
+   "desc": "统计窗口：Nov 27, 2026 – Dec 3, 2026<br>当前排名：#6<br>统计期内新增星：+6,431<br>总星数：6,584<br><a href='https://www.star-history.com/#nvdriver/nvdriver&amp;Date'>Star History 曲线</a> · <a href='https://github.com/nvdriver/nvdriver'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #4 BaaRai/ARTEX｜前5：orca +14,023 / Claude-BugHunter +10,218 / rea +9,366 / ARTEX +9,142 / t3code +8,271",
    "link": "https://github.com/BaaRai/ARTEX",
@@ -715,28 +729,11 @@
    "guid": "Oct 20, 2026 – Oct 26, 2026|new|hmjz100/LinkSwift",
    "pubDate": "Tue, 27 Oct 2026 18:47:08 +0000",
    "desc": "统计窗口：Oct 20, 2026 – Oct 26, 2026<br>当前排名：#20<br>统计期内新增星：+5,313<br>总星数：32,561<br><a href='https://www.star-history.com/#hmjz100/LinkSwift&amp;Date'>Star History 曲线</a> · <a href='https://github.com/hmjz100/LinkSwift'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #11 Nutlope/hallmark（+6,821 ★）",
-   "link": "https://github.com/Nutlope/hallmark",
-   "guid": "Oct 20, 2026 – Oct 26, 2026|new|Nutlope/hallmark",
-   "pubDate": "Tue, 27 Oct 2026 18:47:08 +0000",
-   "desc": "统计窗口：Oct 20, 2026 – Oct 26, 2026<br>当前排名：#11<br>统计期内新增星：+6,821<br>总星数：38,257<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 peach-mitao/peach｜前5：rea +60,520 / security-audit-skill +16,234 / harness2 +11,714 / ai-job-search +11,705 / peach +11,634",
-   "link": "https://github.com/peach-mitao/peach",
-   "guid": "Oct 19, 2026 – Oct 25, 2026|top5|peach-mitao/peach",
-   "pubDate": "Mon, 26 Oct 2026 19:26:39 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +60,520 ★<br>#2 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +16,234 ★<br>#3 <a href='https://github.com/google-research/harness2'>google-research/harness2</a> +11,714 ★<br>#4 <a href='https://github.com/ai-job-search-dev/ai-job-search'>ai-job-search-dev/ai-job-search</a> +11,705 ★<br>#5 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +11,634 ★ ← 新进<br><br>统计窗口：Oct 19, 2026 – Oct 25, 2026<br>当前排名：#5<br>统计期内新增星：+11,634<br>总星数：12,087<br><a href='https://www.star-history.com/#peach-mitao/peach&amp;Date'>Star History 曲线</a> · <a href='https://github.com/peach-mitao/peach'>GitHub</a>"
   }
  ],
- "source_hash": "ec31cfecc0201c8994583f2872c3a5aac9637cf4e55ae65d58702c2cf0b81c5c",
+ "source_hash": "e6febb1fa63dbc0c416e92db3fe5555adb2fb7b00fe4ee95639e530bd6f8e44b",
  "window_guids": [
-  "Nov 26, 2026 – Dec 2, 2026|new|Nutlope/hallmark",
-  "Nov 26, 2026 – Dec 2, 2026|new|QuixiAI/nvdriver",
-  "Nov 26, 2026 – Dec 2, 2026|new|affaan-m/ECC",
-  "Nov 26, 2026 – Dec 2, 2026|new|pbakaus/impeccable",
-  "Nov 26, 2026 – Dec 2, 2026|top5|BaaRai/ARTEX"
+  "Nov 27, 2026 – Dec 3, 2026|new|nvdriver/nvdriver",
+  "Nov 27, 2026 – Dec 3, 2026|new|storytold/craft-anything"
  ]
 }
