@@ -19,9 +19,18 @@
   "4357",
   "4368",
   "4379",
-  "4380"
+  "4380",
+  "4397"
  ],
  "items": [
+  {
+   "title": "🆕 集词云",
+   "link": "https://fuliba123.com/sites/4397.html",
+   "guid": "fuliba123-site-4397",
+   "pubDate": "Fri, 04 Dec 2026 21:26:04 +0000",
+   "desc": "<strong>集词云</strong><br>面向品牌传播与内容运营的中英文词云可视化工具，支持形状排版、词频分析、AI 创作与高清多格式导出。<br><br>🔗 外部链接：<a href='https://jiciyun.com/'>https://jiciyun.com/</a><br>📄 详情页面：<a href='https://fuliba123.com/sites/4397.html'>https://fuliba123.com/sites/4397.html</a>",
+   "discovered_at": "2026-12-04T21:26:04.009201+00:00"
+  },
   {
    "title": "🆕 Codex",
    "link": "https://fuliba123.com/sites/4336.html",
@@ -183,6 +192,6 @@
    "discovered_at": "2026-11-12T00:18:31.060637+00:00"
   }
  ],
- "last_fetch": "2026-12-04T01:41:20.282422+00:00",
+ "last_fetch": "2026-12-04T21:26:04.009201+00:00",
  "seeded_count": 20
 }

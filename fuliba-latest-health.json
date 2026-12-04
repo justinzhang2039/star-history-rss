@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-04T01:41:20.282422+00:00",
+  "checked_at": "2026-12-04T21:26:04.009201+00:00",
   "status": "ok",
   "source_url": "https://fuliba123.com",
-  "last_successful_fetch_at": "2026-12-04T01:41:20.282422+00:00",
-  "known_site_count": 20,
+  "last_successful_fetch_at": "2026-12-04T21:26:04.009201+00:00",
+  "known_site_count": 21,
   "fetched_site_count": 20,
-  "new_items": 0,
-  "item_count": 20,
+  "new_items": 1,
+  "item_count": 21,
   "seeded": 20,
   "error": null
 }
