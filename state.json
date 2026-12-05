@@ -1,5 +1,5 @@
 {
- "window": "Nov 27, 2026 – Dec 3, 2026",
+ "window": "Nov 28, 2026 – Dec 4, 2026",
  "top20": [
   "stablyai/orca",
   "elementalsouls/Claude-BugHunter",
@@ -8,19 +8,19 @@
   "pingdotgg/t3code",
   "nvdriver/nvdriver",
   "obra/superpowers",
-  "firecrawl/firecrawl",
   "mattpocock/skills",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "DietrichGebert/ponytail",
+  "firecrawl/firecrawl",
   "affaan-m/ECC",
-  "cathrynlavery/diagram-design",
+  "DietrichGebert/ponytail",
   "Nutlope/hallmark",
+  "cathrynlavery/diagram-design",
+  "XiaoYouChR/Ghost-Downloader-3",
   "zhouxiaoka/autoclip",
+  "VoltAgent/awesome-design-md",
   "heygen-com/hyperframes",
   "mvanhorn/last30days-skill",
-  "HKUDS/CLI-Anything",
   "pbakaus/impeccable",
-  "storytold/craft-anything"
+  "HKUDS/CLI-Anything"
  ],
  "top5": [
   "stablyai/orca",
@@ -30,6 +30,13 @@
   "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #16 VoltAgent/awesome-design-md（+4,469 ★）",
+   "link": "https://github.com/VoltAgent/awesome-design-md",
+   "guid": "Nov 28, 2026 – Dec 4, 2026|new|VoltAgent/awesome-design-md",
+   "pubDate": "Sat, 05 Dec 2026 21:21:57 +0000",
+   "desc": "统计窗口：Nov 28, 2026 – Dec 4, 2026<br>当前排名：#16<br>统计期内新增星：+4,469<br>总星数：132,812<br><a href='https://www.star-history.com/#VoltAgent/awesome-design-md&amp;Date'>Star History 曲线</a> · <a href='https://github.com/VoltAgent/awesome-design-md'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 storytold/craft-anything（+4,067 ★）",
    "link": "https://github.com/storytold/craft-anything",
@@ -722,18 +729,10 @@
    "guid": "Oct 20, 2026 – Oct 26, 2026|top5|debpalash/VoiceStudio",
    "pubDate": "Tue, 27 Oct 2026 18:47:08 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +54,125 ★<br>#2 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +16,209 ★<br>#3 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +12,255 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,194 ★ ← 新进<br>#5 <a href='https://github.com/DietrichGebert/ponytail'>DietrichGebert/ponytail</a> +9,331 ★<br><br>统计窗口：Oct 20, 2026 – Oct 26, 2026<br>当前排名：#4<br>统计期内新增星：+12,194<br>总星数：90,766<br><a href='https://www.star-history.com/#debpalash/VoiceStudio&amp;Date'>Star History 曲线</a> · <a href='https://github.com/debpalash/VoiceStudio'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 hmjz100/LinkSwift（+5,313 ★）",
-   "link": "https://github.com/hmjz100/LinkSwift",
-   "guid": "Oct 20, 2026 – Oct 26, 2026|new|hmjz100/LinkSwift",
-   "pubDate": "Tue, 27 Oct 2026 18:47:08 +0000",
-   "desc": "统计窗口：Oct 20, 2026 – Oct 26, 2026<br>当前排名：#20<br>统计期内新增星：+5,313<br>总星数：32,561<br><a href='https://www.star-history.com/#hmjz100/LinkSwift&amp;Date'>Star History 曲线</a> · <a href='https://github.com/hmjz100/LinkSwift'>GitHub</a>"
   }
  ],
- "source_hash": "e6febb1fa63dbc0c416e92db3fe5555adb2fb7b00fe4ee95639e530bd6f8e44b",
+ "source_hash": "f53afc525f1083910ebe65526767b3f286413b14cb96e3f2d61b440b8b2ebcb0",
  "window_guids": [
-  "Nov 27, 2026 – Dec 3, 2026|new|nvdriver/nvdriver",
-  "Nov 27, 2026 – Dec 3, 2026|new|storytold/craft-anything"
+  "Nov 28, 2026 – Dec 4, 2026|new|VoltAgent/awesome-design-md"
  ]
 }
