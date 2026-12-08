@@ -1,35 +1,70 @@
 {
- "window": "Nov 29, 2026 – Dec 5, 2026",
+ "window": "Nov 30, 2026 – Dec 6, 2026",
  "top20": [
   "stablyai/orca",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "elementalsouls/Claude-BugHunter",
   "pingdotgg/t3code",
   "nvdriver/nvdriver",
-  "mattpocock/skills",
+  "elementalsouls/Claude-BugHunter",
   "VoltAgent/awesome-design-md",
+  "mattpocock/skills",
+  "Niko1221/Strata",
   "obra/superpowers",
-  "firecrawl/firecrawl",
-  "Nutlope/hallmark",
+  "RinDig/icm-architect",
   "affaan-m/ECC",
+  "Nutlope/hallmark",
+  "firecrawl/firecrawl",
   "DietrichGebert/ponytail",
   "cathrynlavery/diagram-design",
-  "mvanhorn/last30days-skill",
-  "XiaoYouChR/Ghost-Downloader-3",
-  "heygen-com/hyperframes",
-  "zhouxiaoka/autoclip",
+  "thesysdev/openui",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
   "pbakaus/impeccable",
-  "storytold/craft-anything"
+  "heygen-com/hyperframes"
  ],
  "top5": [
   "stablyai/orca",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "elementalsouls/Claude-BugHunter",
-  "pingdotgg/t3code"
+  "pingdotgg/t3code",
+  "nvdriver/nvdriver"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 nvdriver/nvdriver｜前5：orca +15,755 / rea +8,474 / ARTEX +7,615 / t3code +7,573 / nvdriver +7,090",
+   "link": "https://github.com/nvdriver/nvdriver",
+   "guid": "Nov 30, 2026 – Dec 6, 2026|top5|nvdriver/nvdriver",
+   "pubDate": "Tue, 08 Dec 2026 03:03:55 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +15,755 ★<br>#2 <a href='https://github.com/morluto/rea'>morluto/rea</a> +8,474 ★<br>#3 <a href='https://github.com/BaaRai/ARTEX'>BaaRai/ARTEX</a> +7,615 ★<br>#4 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +7,573 ★<br>#5 <a href='https://github.com/nvdriver/nvdriver'>nvdriver/nvdriver</a> +7,090 ★ ← 新进<br><br>统计窗口：Nov 30, 2026 – Dec 6, 2026<br>当前排名：#5<br>统计期内新增星：+7,090<br>总星数：7,562<br><a href='https://www.star-history.com/#nvdriver/nvdriver&amp;Date'>Star History 曲线</a> · <a href='https://github.com/nvdriver/nvdriver'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 nextlevelbuilder/ui-ux-pro-max-skill（+4,168 ★）",
+   "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "guid": "Nov 30, 2026 – Dec 6, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill",
+   "pubDate": "Tue, 08 Dec 2026 03:03:55 +0000",
+   "desc": "统计窗口：Nov 30, 2026 – Dec 6, 2026<br>当前排名：#18<br>统计期内新增星：+4,168<br>总星数：160,496<br><a href='https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&amp;Date'>Star History 曲线</a> · <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #17 thesysdev/openui（+4,171 ★）",
+   "link": "https://github.com/thesysdev/openui",
+   "guid": "Nov 30, 2026 – Dec 6, 2026|new|thesysdev/openui",
+   "pubDate": "Tue, 08 Dec 2026 03:03:55 +0000",
+   "desc": "统计窗口：Nov 30, 2026 – Dec 6, 2026<br>当前排名：#17<br>统计期内新增星：+4,171<br>总星数：20,489<br><a href='https://www.star-history.com/#thesysdev/openui&amp;Date'>Star History 曲线</a> · <a href='https://github.com/thesysdev/openui'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #11 RinDig/icm-architect（+5,294 ★）",
+   "link": "https://github.com/RinDig/icm-architect",
+   "guid": "Nov 30, 2026 – Dec 6, 2026|new|RinDig/icm-architect",
+   "pubDate": "Tue, 08 Dec 2026 03:03:55 +0000",
+   "desc": "统计窗口：Nov 30, 2026 – Dec 6, 2026<br>当前排名：#11<br>统计期内新增星：+5,294<br>总星数：8,649<br><a href='https://www.star-history.com/#RinDig/icm-architect&amp;Date'>Star History 曲线</a> · <a href='https://github.com/RinDig/icm-architect'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #9 Niko1221/Strata（+5,774 ★）",
+   "link": "https://github.com/Niko1221/Strata",
+   "guid": "Nov 30, 2026 – Dec 6, 2026|new|Niko1221/Strata",
+   "pubDate": "Tue, 08 Dec 2026 03:03:55 +0000",
+   "desc": "统计窗口：Nov 30, 2026 – Dec 6, 2026<br>当前排名：#9<br>统计期内新增星：+5,774<br>总星数：56,086<br><a href='https://www.star-history.com/#Niko1221/Strata&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Niko1221/Strata'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 storytold/craft-anything（+4,063 ★）",
    "link": "https://github.com/storytold/craft-anything",
@@ -694,45 +729,14 @@
    "guid": "Oct 22, 2026 – Oct 28, 2026|new|HKUDS/DeepTutor",
    "pubDate": "Thu, 29 Oct 2026 19:03:15 +0000",
    "desc": "统计窗口：Oct 22, 2026 – Oct 28, 2026<br>当前排名：#13<br>统计期内新增星：+6,604<br>总星数：49,448<br><a href='https://www.star-history.com/#HKUDS/DeepTutor&amp;Date'>Star History 曲线</a> · <a href='https://github.com/HKUDS/DeepTutor'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #2 Gathin23/cleanyourtv（+23,651 ★）",
-   "link": "https://github.com/Gathin23/cleanyourtv",
-   "guid": "Oct 22, 2026 – Oct 28, 2026|new|Gathin23/cleanyourtv",
-   "pubDate": "Thu, 29 Oct 2026 19:03:15 +0000",
-   "desc": "统计窗口：Oct 22, 2026 – Oct 28, 2026<br>当前排名：#2<br>统计期内新增星：+23,651<br>总星数：44,962<br><a href='https://www.star-history.com/#Gathin23/cleanyourtv&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Gathin23/cleanyourtv'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 Nutlope/hallmark｜前5：rea +48,657 / security-audit-skill +15,959 / peach +12,766 / VoiceStudio +12,699 / hallmark +9,067",
-   "link": "https://github.com/Nutlope/hallmark",
-   "guid": "Oct 21, 2026 – Oct 27, 2026|top5|Nutlope/hallmark",
-   "pubDate": "Wed, 28 Oct 2026 18:57:14 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +48,657 ★<br>#2 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +15,959 ★<br>#3 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +12,766 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,699 ★<br>#5 <a href='https://github.com/Nutlope/hallmark'>Nutlope/hallmark</a> +9,067 ★ ← 新进<br><br>统计窗口：Oct 21, 2026 – Oct 27, 2026<br>当前排名：#5<br>统计期内新增星：+9,067<br>总星数：40,250<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 TauricResearch/TradingAgents（+5,221 ★）",
-   "link": "https://github.com/TauricResearch/TradingAgents",
-   "guid": "Oct 21, 2026 – Oct 27, 2026|new|TauricResearch/TradingAgents",
-   "pubDate": "Wed, 28 Oct 2026 18:57:14 +0000",
-   "desc": "统计窗口：Oct 21, 2026 – Oct 27, 2026<br>当前排名：#20<br>统计期内新增星：+5,221<br>总星数：117,709<br><a href='https://www.star-history.com/#TauricResearch/TradingAgents&amp;Date'>Star History 曲线</a> · <a href='https://github.com/TauricResearch/TradingAgents'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #9 elayadesign/ai-design-skills（+7,215 ★）",
-   "link": "https://github.com/elayadesign/ai-design-skills",
-   "guid": "Oct 21, 2026 – Oct 27, 2026|new|elayadesign/ai-design-skills",
-   "pubDate": "Wed, 28 Oct 2026 18:57:14 +0000",
-   "desc": "统计窗口：Oct 21, 2026 – Oct 27, 2026<br>当前排名：#9<br>统计期内新增星：+7,215<br>总星数：10,767<br><a href='https://www.star-history.com/#elayadesign/ai-design-skills&amp;Date'>Star History 曲线</a> · <a href='https://github.com/elayadesign/ai-design-skills'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 DietrichGebert/ponytail｜前5：rea +54,125 / security-audit-skill +16,209 / peach +12,255 / VoiceStudio +12,194 / ponytail +9,331",
-   "link": "https://github.com/DietrichGebert/ponytail",
-   "guid": "Oct 20, 2026 – Oct 26, 2026|top5|DietrichGebert/ponytail",
-   "pubDate": "Tue, 27 Oct 2026 18:47:08 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +54,125 ★<br>#2 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +16,209 ★<br>#3 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +12,255 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,194 ★<br>#5 <a href='https://github.com/DietrichGebert/ponytail'>DietrichGebert/ponytail</a> +9,331 ★ ← 新进<br><br>统计窗口：Oct 20, 2026 – Oct 26, 2026<br>当前排名：#5<br>统计期内新增星：+9,331<br>总星数：177,824<br><a href='https://www.star-history.com/#DietrichGebert/ponytail&amp;Date'>Star History 曲线</a> · <a href='https://github.com/DietrichGebert/ponytail'>GitHub</a>"
   }
  ],
- "source_hash": "d37750db314afa6a5446bc40ad5b489fb79b304faac6ccc75861ad6f48221a76",
+ "source_hash": "0a6f57bb9d623430db42830ea6718244f24b9d20ee3e265de5347888e9a2138d",
  "window_guids": [
-  "Nov 29, 2026 – Dec 5, 2026|new|storytold/craft-anything"
+  "Nov 30, 2026 – Dec 6, 2026|new|Niko1221/Strata",
+  "Nov 30, 2026 – Dec 6, 2026|new|RinDig/icm-architect",
+  "Nov 30, 2026 – Dec 6, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill",
+  "Nov 30, 2026 – Dec 6, 2026|new|thesysdev/openui",
+  "Nov 30, 2026 – Dec 6, 2026|top5|nvdriver/nvdriver"
  ]
 }
