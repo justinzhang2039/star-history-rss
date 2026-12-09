@@ -1,35 +1,56 @@
 {
- "window": "Nov 30, 2026 – Dec 6, 2026",
+ "window": "Dec 1, 2026 – Dec 7, 2026",
  "top20": [
   "stablyai/orca",
   "morluto/rea",
-  "BaaRai/ARTEX",
   "pingdotgg/t3code",
-  "nvdriver/nvdriver",
-  "elementalsouls/Claude-BugHunter",
-  "VoltAgent/awesome-design-md",
-  "mattpocock/skills",
   "Niko1221/Strata",
-  "obra/superpowers",
+  "VoltAgent/awesome-design-md",
+  "BaaRai/ARTEX",
   "RinDig/icm-architect",
-  "affaan-m/ECC",
-  "Nutlope/hallmark",
-  "firecrawl/firecrawl",
-  "DietrichGebert/ponytail",
-  "cathrynlavery/diagram-design",
+  "mattpocock/skills",
+  "elementalsouls/Claude-BugHunter",
   "thesysdev/openui",
+  "nvdriver/nvdriver",
+  "affaan-m/ECC",
+  "obra/superpowers",
+  "Nutlope/hallmark",
+  "DietrichGebert/ponytail",
   "nextlevelbuilder/ui-ux-pro-max-skill",
-  "pbakaus/impeccable",
-  "heygen-com/hyperframes"
+  "firecrawl/firecrawl",
+  "cathrynlavery/diagram-design",
+  "tt-a1i/archify",
+  "pbakaus/impeccable"
  ],
  "top5": [
   "stablyai/orca",
   "morluto/rea",
-  "BaaRai/ARTEX",
   "pingdotgg/t3code",
-  "nvdriver/nvdriver"
+  "Niko1221/Strata",
+  "VoltAgent/awesome-design-md"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 VoltAgent/awesome-design-md｜前5：orca +16,828 / rea +8,168 / t3code +7,630 / Strata +7,372 / awesome-design-md +7,144",
+   "link": "https://github.com/VoltAgent/awesome-design-md",
+   "guid": "Dec 1, 2026 – Dec 7, 2026|top5|VoltAgent/awesome-design-md",
+   "pubDate": "Wed, 09 Dec 2026 00:12:17 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +16,828 ★<br>#2 <a href='https://github.com/morluto/rea'>morluto/rea</a> +8,168 ★<br>#3 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +7,630 ★<br>#4 <a href='https://github.com/Niko1221/Strata'>Niko1221/Strata</a> +7,372 ★<br>#5 <a href='https://github.com/VoltAgent/awesome-design-md'>VoltAgent/awesome-design-md</a> +7,144 ★ ← 新进<br><br>统计窗口：Dec 1, 2026 – Dec 7, 2026<br>当前排名：#5<br>统计期内新增星：+7,144<br>总星数：137,453<br><a href='https://www.star-history.com/#VoltAgent/awesome-design-md&amp;Date'>Star History 曲线</a> · <a href='https://github.com/VoltAgent/awesome-design-md'>GitHub</a>"
+  },
+  {
+   "title": "🔥 新进前5 #4 Niko1221/Strata｜前5：orca +16,828 / rea +8,168 / t3code +7,630 / Strata +7,372 / awesome-design-md +7,144",
+   "link": "https://github.com/Niko1221/Strata",
+   "guid": "Dec 1, 2026 – Dec 7, 2026|top5|Niko1221/Strata",
+   "pubDate": "Wed, 09 Dec 2026 00:12:17 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +16,828 ★<br>#2 <a href='https://github.com/morluto/rea'>morluto/rea</a> +8,168 ★<br>#3 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +7,630 ★<br>#4 <a href='https://github.com/Niko1221/Strata'>Niko1221/Strata</a> +7,372 ★ ← 新进<br>#5 <a href='https://github.com/VoltAgent/awesome-design-md'>VoltAgent/awesome-design-md</a> +7,144 ★<br><br>统计窗口：Dec 1, 2026 – Dec 7, 2026<br>当前排名：#4<br>统计期内新增星：+7,372<br>总星数：57,648<br><a href='https://www.star-history.com/#Niko1221/Strata&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Niko1221/Strata'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 tt-a1i/archify（+4,082 ★）",
+   "link": "https://github.com/tt-a1i/archify",
+   "guid": "Dec 1, 2026 – Dec 7, 2026|new|tt-a1i/archify",
+   "pubDate": "Wed, 09 Dec 2026 00:12:17 +0000",
+   "desc": "统计窗口：Dec 1, 2026 – Dec 7, 2026<br>当前排名：#19<br>统计期内新增星：+4,082<br>总星数：106,267<br><a href='https://www.star-history.com/#tt-a1i/archify&amp;Date'>Star History 曲线</a> · <a href='https://github.com/tt-a1i/archify'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #5 nvdriver/nvdriver｜前5：orca +15,755 / rea +8,474 / ARTEX +7,615 / t3code +7,573 / nvdriver +7,090",
    "link": "https://github.com/nvdriver/nvdriver",
@@ -708,35 +729,12 @@
    "guid": "Oct 23, 2026 – Oct 29, 2026|top5|Nutlope/hallmark",
    "pubDate": "Fri, 30 Oct 2026 18:41:27 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +41,585 ★<br>#2 <a href='https://github.com/Gathin23/cleanyourtv'>Gathin23/cleanyourtv</a> +20,597 ★<br>#3 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +13,078 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,787 ★<br>#5 <a href='https://github.com/Nutlope/hallmark'>Nutlope/hallmark</a> +11,445 ★ ← 新进<br><br>统计窗口：Oct 23, 2026 – Oct 29, 2026<br>当前排名：#5<br>统计期内新增星：+11,445<br>总星数：42,514<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #16 togg53192-cmd/jailbreaks（+6,087 ★）",
-   "link": "https://github.com/togg53192-cmd/jailbreaks",
-   "guid": "Oct 23, 2026 – Oct 29, 2026|new|togg53192-cmd/jailbreaks",
-   "pubDate": "Fri, 30 Oct 2026 18:41:27 +0000",
-   "desc": "统计窗口：Oct 23, 2026 – Oct 29, 2026<br>当前排名：#16<br>统计期内新增星：+6,087<br>总星数：10,266<br><a href='https://www.star-history.com/#togg53192-cmd/jailbreaks&amp;Date'>Star History 曲线</a> · <a href='https://github.com/togg53192-cmd/jailbreaks'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #2 Gathin23/cleanyourtv｜前5：rea +44,697 / cleanyourtv +23,651 / security-audit-skill +14,697 / VoiceStudio +12,731 / peach +12,297",
-   "link": "https://github.com/Gathin23/cleanyourtv",
-   "guid": "Oct 22, 2026 – Oct 28, 2026|top5|Gathin23/cleanyourtv",
-   "pubDate": "Thu, 29 Oct 2026 19:03:15 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +44,697 ★<br>#2 <a href='https://github.com/Gathin23/cleanyourtv'>Gathin23/cleanyourtv</a> +23,651 ★ ← 新进<br>#3 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +14,697 ★<br>#4 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,731 ★<br>#5 <a href='https://github.com/peach-mitao/peach'>peach-mitao/peach</a> +12,297 ★<br><br>统计窗口：Oct 22, 2026 – Oct 28, 2026<br>当前排名：#2<br>统计期内新增星：+23,651<br>总星数：44,962<br><a href='https://www.star-history.com/#Gathin23/cleanyourtv&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Gathin23/cleanyourtv'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #13 HKUDS/DeepTutor（+6,604 ★）",
-   "link": "https://github.com/HKUDS/DeepTutor",
-   "guid": "Oct 22, 2026 – Oct 28, 2026|new|HKUDS/DeepTutor",
-   "pubDate": "Thu, 29 Oct 2026 19:03:15 +0000",
-   "desc": "统计窗口：Oct 22, 2026 – Oct 28, 2026<br>当前排名：#13<br>统计期内新增星：+6,604<br>总星数：49,448<br><a href='https://www.star-history.com/#HKUDS/DeepTutor&amp;Date'>Star History 曲线</a> · <a href='https://github.com/HKUDS/DeepTutor'>GitHub</a>"
   }
  ],
- "source_hash": "0a6f57bb9d623430db42830ea6718244f24b9d20ee3e265de5347888e9a2138d",
+ "source_hash": "968b4f148a9bd142858eda54eac5765b7dca971b92d3867930429b8ab32ebca0",
  "window_guids": [
-  "Nov 30, 2026 – Dec 6, 2026|new|Niko1221/Strata",
-  "Nov 30, 2026 – Dec 6, 2026|new|RinDig/icm-architect",
-  "Nov 30, 2026 – Dec 6, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill",
-  "Nov 30, 2026 – Dec 6, 2026|new|thesysdev/openui",
-  "Nov 30, 2026 – Dec 6, 2026|top5|nvdriver/nvdriver"
+  "Dec 1, 2026 – Dec 7, 2026|new|tt-a1i/archify",
+  "Dec 1, 2026 – Dec 7, 2026|top5|Niko1221/Strata",
+  "Dec 1, 2026 – Dec 7, 2026|top5|VoltAgent/awesome-design-md"
  ]
 }
