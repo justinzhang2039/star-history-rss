@@ -1,35 +1,63 @@
 {
- "window": "Dec 2, 2026 – Dec 8, 2026",
+ "window": "Dec 3, 2026 – Dec 9, 2026",
  "top20": [
   "stablyai/orca",
   "Niko1221/Strata",
-  "morluto/rea",
   "RinDig/icm-architect",
-  "VoltAgent/awesome-design-md",
+  "morluto/rea",
   "pingdotgg/t3code",
-  "BaaRai/ARTEX",
-  "thesysdev/openui",
+  "VoltAgent/awesome-design-md",
   "mattpocock/skills",
+  "magnitudedev/magnitude",
+  "thesysdev/openui",
+  "BaaRai/ARTEX",
   "affaan-m/ECC",
-  "elementalsouls/Claude-BugHunter",
-  "obra/superpowers",
+  "tt-a1i/archify",
+  "hindsightai/hindsight",
   "DietrichGebert/ponytail",
   "xerj-org/xerj",
+  "obra/superpowers",
   "nextlevelbuilder/ui-ux-pro-max-skill",
-  "magnitudedev/magnitude",
-  "tt-a1i/archify",
-  "Nutlope/hallmark",
-  "firecrawl/firecrawl",
+  "lukasz-madon/awesome-remote-job",
+  "sindresorhus/awesome",
   "pbakaus/impeccable"
  ],
  "top5": [
   "stablyai/orca",
   "Niko1221/Strata",
-  "morluto/rea",
   "RinDig/icm-architect",
-  "VoltAgent/awesome-design-md"
+  "morluto/rea",
+  "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 pingdotgg/t3code｜前5：orca +18,331 / Strata +9,179 / icm-architect +8,288 / rea +7,814 / t3code +7,535",
+   "link": "https://github.com/pingdotgg/t3code",
+   "guid": "Dec 3, 2026 – Dec 9, 2026|top5|pingdotgg/t3code",
+   "pubDate": "Fri, 11 Dec 2026 06:42:02 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +18,331 ★<br>#2 <a href='https://github.com/Niko1221/Strata'>Niko1221/Strata</a> +9,179 ★<br>#3 <a href='https://github.com/RinDig/icm-architect'>RinDig/icm-architect</a> +8,288 ★<br>#4 <a href='https://github.com/morluto/rea'>morluto/rea</a> +7,814 ★<br>#5 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +7,535 ★ ← 新进<br><br>统计窗口：Dec 3, 2026 – Dec 9, 2026<br>当前排名：#5<br>统计期内新增星：+7,535<br>总星数：95,944<br><a href='https://www.star-history.com/#pingdotgg/t3code&amp;Date'>Star History 曲线</a> · <a href='https://github.com/pingdotgg/t3code'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 sindresorhus/awesome（+3,834 ★）",
+   "link": "https://github.com/sindresorhus/awesome",
+   "guid": "Dec 3, 2026 – Dec 9, 2026|new|sindresorhus/awesome",
+   "pubDate": "Fri, 11 Dec 2026 06:42:02 +0000",
+   "desc": "统计窗口：Dec 3, 2026 – Dec 9, 2026<br>当前排名：#19<br>统计期内新增星：+3,834<br>总星数：550,678<br><a href='https://www.star-history.com/#sindresorhus/awesome&amp;Date'>Star History 曲线</a> · <a href='https://github.com/sindresorhus/awesome'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 lukasz-madon/awesome-remote-job（+3,908 ★）",
+   "link": "https://github.com/lukasz-madon/awesome-remote-job",
+   "guid": "Dec 3, 2026 – Dec 9, 2026|new|lukasz-madon/awesome-remote-job",
+   "pubDate": "Fri, 11 Dec 2026 06:42:02 +0000",
+   "desc": "统计窗口：Dec 3, 2026 – Dec 9, 2026<br>当前排名：#18<br>统计期内新增星：+3,908<br>总星数：55,437<br><a href='https://www.star-history.com/#lukasz-madon/awesome-remote-job&amp;Date'>Star History 曲线</a> · <a href='https://github.com/lukasz-madon/awesome-remote-job'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #13 hindsightai/hindsight（+4,428 ★）",
+   "link": "https://github.com/hindsightai/hindsight",
+   "guid": "Dec 3, 2026 – Dec 9, 2026|new|hindsightai/hindsight",
+   "pubDate": "Fri, 11 Dec 2026 06:42:02 +0000",
+   "desc": "统计窗口：Dec 3, 2026 – Dec 9, 2026<br>当前排名：#13<br>统计期内新增星：+4,428<br>总星数：69,713<br><a href='https://www.star-history.com/#hindsightai/hindsight&amp;Date'>Star History 曲线</a> · <a href='https://github.com/hindsightai/hindsight'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #4 RinDig/icm-architect｜前5：orca +17,721 / Strata +8,383 / rea +8,006 / icm-architect +7,859 / awesome-design-md +7,578",
    "link": "https://github.com/RinDig/icm-architect",
@@ -701,40 +729,13 @@
    "guid": "Oct 26, 2026 – Nov 1, 2026|top5|HKUDS/DeepTutor",
    "pubDate": "Mon, 02 Nov 2026 22:23:13 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +34,332 ★<br>#2 <a href='https://github.com/Gathin23/cleanyourtv'>Gathin23/cleanyourtv</a> +13,312 ★<br>#3 <a href='https://github.com/pbakaus/impeccable'>pbakaus/impeccable</a> +11,819 ★<br>#4 <a href='https://github.com/HKUDS/DeepTutor'>HKUDS/DeepTutor</a> +11,153 ★ ← 新进<br>#5 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +11,076 ★<br><br>统计窗口：Oct 26, 2026 – Nov 1, 2026<br>当前排名：#4<br>统计期内新增星：+11,153<br>总星数：54,238<br><a href='https://www.star-history.com/#HKUDS/DeepTutor&amp;Date'>Star History 曲线</a> · <a href='https://github.com/HKUDS/DeepTutor'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #15 thedotmack/claude-mem（+6,863 ★）",
-   "link": "https://github.com/thedotmack/claude-mem",
-   "guid": "Oct 26, 2026 – Nov 1, 2026|new|thedotmack/claude-mem",
-   "pubDate": "Mon, 02 Nov 2026 22:23:13 +0000",
-   "desc": "统计窗口：Oct 26, 2026 – Nov 1, 2026<br>当前排名：#15<br>统计期内新增星：+6,863<br>总星数：110,522<br><a href='https://www.star-history.com/#thedotmack/claude-mem&amp;Date'>Star History 曲线</a> · <a href='https://github.com/thedotmack/claude-mem'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 obra/superpowers（+5,822 ★）",
-   "link": "https://github.com/obra/superpowers",
-   "guid": "Oct 25, 2026 – Oct 31, 2026|new|obra/superpowers",
-   "pubDate": "Sun, 01 Nov 2026 18:28:24 +0000",
-   "desc": "统计窗口：Oct 25, 2026 – Oct 31, 2026<br>当前排名：#20<br>统计期内新增星：+5,822<br>总星数：310,438<br><a href='https://www.star-history.com/#obra/superpowers&amp;Date'>Star History 曲线</a> · <a href='https://github.com/obra/superpowers'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 pingdotgg/t3code（+6,249 ★）",
-   "link": "https://github.com/pingdotgg/t3code",
-   "guid": "Oct 25, 2026 – Oct 31, 2026|new|pingdotgg/t3code",
-   "pubDate": "Sun, 01 Nov 2026 18:28:24 +0000",
-   "desc": "统计窗口：Oct 25, 2026 – Oct 31, 2026<br>当前排名：#17<br>统计期内新增星：+6,249<br>总星数：36,995<br><a href='https://www.star-history.com/#pingdotgg/t3code&amp;Date'>Star History 曲线</a> · <a href='https://github.com/pingdotgg/t3code'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 pbakaus/impeccable｜前5：rea +39,396 / cleanyourtv +18,436 / VoiceStudio +12,496 / hallmark +11,904 / impeccable +11,896",
-   "link": "https://github.com/pbakaus/impeccable",
-   "guid": "Oct 24, 2026 – Oct 30, 2026|top5|pbakaus/impeccable",
-   "pubDate": "Sun, 01 Nov 2026 00:20:08 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +39,396 ★<br>#2 <a href='https://github.com/Gathin23/cleanyourtv'>Gathin23/cleanyourtv</a> +18,436 ★<br>#3 <a href='https://github.com/debpalash/VoiceStudio'>debpalash/VoiceStudio</a> +12,496 ★<br>#4 <a href='https://github.com/Nutlope/hallmark'>Nutlope/hallmark</a> +11,904 ★<br>#5 <a href='https://github.com/pbakaus/impeccable'>pbakaus/impeccable</a> +11,896 ★ ← 新进<br><br>统计窗口：Oct 24, 2026 – Oct 30, 2026<br>当前排名：#5<br>统计期内新增星：+11,896<br>总星数：97,829<br><a href='https://www.star-history.com/#pbakaus/impeccable&amp;Date'>Star History 曲线</a> · <a href='https://github.com/pbakaus/impeccable'>GitHub</a>"
   }
  ],
- "source_hash": "6315ff2c631c99e8167a39e02cdcc01435880a195e7b2c8b5b530fd558520f75",
+ "source_hash": "bdcc8e616222f36df8b388c544cd83680d070f9f17182b65a43e35f4743277bf",
  "window_guids": [
-  "Dec 2, 2026 – Dec 8, 2026|new|magnitudedev/magnitude",
-  "Dec 2, 2026 – Dec 8, 2026|new|xerj-org/xerj",
-  "Dec 2, 2026 – Dec 8, 2026|top5|RinDig/icm-architect"
+  "Dec 3, 2026 – Dec 9, 2026|new|hindsightai/hindsight",
+  "Dec 3, 2026 – Dec 9, 2026|new|lukasz-madon/awesome-remote-job",
+  "Dec 3, 2026 – Dec 9, 2026|new|sindresorhus/awesome",
+  "Dec 3, 2026 – Dec 9, 2026|top5|pingdotgg/t3code"
  ]
 }
