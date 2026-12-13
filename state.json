@@ -1,35 +1,56 @@
 {
- "window": "Dec 4, 2026 – Dec 10, 2026",
+ "window": "Dec 5, 2026 – Dec 11, 2026",
  "top20": [
   "stablyai/orca",
   "Niko1221/Strata",
   "RinDig/icm-architect",
+  "magnitudedev/magnitude",
   "pingdotgg/t3code",
   "morluto/rea",
-  "magnitudedev/magnitude",
+  "hindsightai/hindsight",
+  "twobirdsfly/Hentai-Park",
+  "BaaRai/ARTEX",
   "VoltAgent/awesome-design-md",
   "mattpocock/skills",
   "thesysdev/openui",
-  "BaaRai/ARTEX",
-  "hindsightai/hindsight",
   "affaan-m/ECC",
   "tt-a1i/archify",
   "DietrichGebert/ponytail",
   "xerj-org/xerj",
-  "nextlevelbuilder/ui-ux-pro-max-skill",
   "lukasz-madon/awesome-remote-job",
-  "obra/superpowers",
-  "sindresorhus/awesome",
-  "BitterSecurity/Decepticon"
+  "langbot-app/LangBot",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
+  "obra/superpowers"
  ],
  "top5": [
   "stablyai/orca",
   "Niko1221/Strata",
   "RinDig/icm-architect",
-  "pingdotgg/t3code",
-  "morluto/rea"
+  "magnitudedev/magnitude",
+  "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #4 magnitudedev/magnitude｜前5：orca +19,681 / Strata +9,776 / icm-architect +8,276 / magnitude +8,092 / t3code +7,897",
+   "link": "https://github.com/magnitudedev/magnitude",
+   "guid": "Dec 5, 2026 – Dec 11, 2026|top5|magnitudedev/magnitude",
+   "pubDate": "Sun, 13 Dec 2026 05:17:59 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,681 ★<br>#2 <a href='https://github.com/Niko1221/Strata'>Niko1221/Strata</a> +9,776 ★<br>#3 <a href='https://github.com/RinDig/icm-architect'>RinDig/icm-architect</a> +8,276 ★<br>#4 <a href='https://github.com/magnitudedev/magnitude'>magnitudedev/magnitude</a> +8,092 ★ ← 新进<br>#5 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +7,897 ★<br><br>统计窗口：Dec 5, 2026 – Dec 11, 2026<br>当前排名：#4<br>统计期内新增星：+8,092<br>总星数：18,406<br><a href='https://www.star-history.com/#magnitudedev/magnitude&amp;Date'>Star History 曲线</a> · <a href='https://github.com/magnitudedev/magnitude'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 langbot-app/LangBot（+3,995 ★）",
+   "link": "https://github.com/langbot-app/LangBot",
+   "guid": "Dec 5, 2026 – Dec 11, 2026|new|langbot-app/LangBot",
+   "pubDate": "Sun, 13 Dec 2026 05:17:59 +0000",
+   "desc": "统计窗口：Dec 5, 2026 – Dec 11, 2026<br>当前排名：#18<br>统计期内新增星：+3,995<br>总星数：23,909<br><a href='https://www.star-history.com/#langbot-app/LangBot&amp;Date'>Star History 曲线</a> · <a href='https://github.com/langbot-app/LangBot'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #8 twobirdsfly/Hentai-Park（+6,206 ★）",
+   "link": "https://github.com/twobirdsfly/Hentai-Park",
+   "guid": "Dec 5, 2026 – Dec 11, 2026|new|twobirdsfly/Hentai-Park",
+   "pubDate": "Sun, 13 Dec 2026 05:17:59 +0000",
+   "desc": "统计窗口：Dec 5, 2026 – Dec 11, 2026<br>当前排名：#8<br>统计期内新增星：+6,206<br>总星数：9,826<br><a href='https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;Date'>Star History 曲线</a> · <a href='https://github.com/twobirdsfly/Hentai-Park'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 BitterSecurity/Decepticon（+3,630 ★）",
    "link": "https://github.com/BitterSecurity/Decepticon",
@@ -708,31 +729,12 @@
    "guid": "Oct 27, 2026 – Nov 2, 2026|new|Donchitos/Claude-Code-Game-Studios",
    "pubDate": "Tue, 03 Nov 2026 20:11:08 +0000",
    "desc": "统计窗口：Oct 27, 2026 – Nov 2, 2026<br>当前排名：#18<br>统计期内新增星：+6,268<br>总星数：34,401<br><a href='https://www.star-history.com/#Donchitos/Claude-Code-Game-Studios&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Donchitos/Claude-Code-Game-Studios'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 HunYiSage/dsh-purge（+6,363 ★）",
-   "link": "https://github.com/HunYiSage/dsh-purge",
-   "guid": "Oct 27, 2026 – Nov 2, 2026|new|HunYiSage/dsh-purge",
-   "pubDate": "Tue, 03 Nov 2026 20:11:08 +0000",
-   "desc": "统计窗口：Oct 27, 2026 – Nov 2, 2026<br>当前排名：#17<br>统计期内新增星：+6,363<br>总星数：16,969<br><a href='https://www.star-history.com/#HunYiSage/dsh-purge&amp;Date'>Star History 曲线</a> · <a href='https://github.com/HunYiSage/dsh-purge'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #16 Orkas-AI/Orkas（+6,462 ★）",
-   "link": "https://github.com/Orkas-AI/Orkas",
-   "guid": "Oct 27, 2026 – Nov 2, 2026|new|Orkas-AI/Orkas",
-   "pubDate": "Tue, 03 Nov 2026 20:11:08 +0000",
-   "desc": "统计窗口：Oct 27, 2026 – Nov 2, 2026<br>当前排名：#16<br>统计期内新增星：+6,462<br>总星数：8,970<br><a href='https://www.star-history.com/#Orkas-AI/Orkas&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Orkas-AI/Orkas'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #8 vercel-labs/agent-desktop（+9,148 ★）",
-   "link": "https://github.com/vercel-labs/agent-desktop",
-   "guid": "Oct 27, 2026 – Nov 2, 2026|new|vercel-labs/agent-desktop",
-   "pubDate": "Tue, 03 Nov 2026 20:11:08 +0000",
-   "desc": "统计窗口：Oct 27, 2026 – Nov 2, 2026<br>当前排名：#8<br>统计期内新增星：+9,148<br>总星数：12,077<br><a href='https://www.star-history.com/#vercel-labs/agent-desktop&amp;Date'>Star History 曲线</a> · <a href='https://github.com/vercel-labs/agent-desktop'>GitHub</a>"
   }
  ],
- "source_hash": "e6c853faf78f6063ecd1924e6e67792a67b1d239e6e4a0167a5df1f3d453655d",
+ "source_hash": "7ee954367e3f516d458c8df283dd1febfae70e3f6d211489862da44fc52a79f4",
  "window_guids": [
-  "Dec 4, 2026 – Dec 10, 2026|new|BitterSecurity/Decepticon"
+  "Dec 5, 2026 – Dec 11, 2026|new|langbot-app/LangBot",
+  "Dec 5, 2026 – Dec 11, 2026|new|twobirdsfly/Hentai-Park",
+  "Dec 5, 2026 – Dec 11, 2026|top5|magnitudedev/magnitude"
  ]
 }
