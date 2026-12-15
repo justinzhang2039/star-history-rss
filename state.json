@@ -1,35 +1,63 @@
 {
- "window": "Dec 6, 2026 – Dec 12, 2026",
+ "window": "Dec 7, 2026 – Dec 13, 2026",
  "top20": [
   "stablyai/orca",
   "Ray-lea/Argus",
-  "Niko1221/Strata",
+  "twobirdsfly/Hentai-Park",
   "magnitudedev/magnitude",
   "pingdotgg/t3code",
-  "twobirdsfly/Hentai-Park",
-  "morluto/rea",
+  "Niko1221/Strata",
   "hindsightai/hindsight",
+  "morluto/rea",
   "BaaRai/ARTEX",
   "DietrichGebert/ponytail",
-  "mattpocock/skills",
-  "RinDig/icm-architect",
-  "tt-a1i/archify",
-  "affaan-m/ECC",
-  "langbot-app/LangBot",
-  "VoltAgent/awesome-design-md",
-  "thesysdev/openui",
-  "lukasz-madon/awesome-remote-job",
   "heygen-com/hyperframes",
-  "cloudflare/security-audit-skill"
+  "mattpocock/skills",
+  "tt-a1i/archify",
+  "langbot-app/LangBot",
+  "affaan-m/ECC",
+  "mksglu/context-mode",
+  "BitterSecurity/Decepticon",
+  "cloudflare/security-audit-skill",
+  "rokartur/rscode",
+  "RinDig/icm-architect"
  ],
  "top5": [
   "stablyai/orca",
   "Ray-lea/Argus",
-  "Niko1221/Strata",
+  "twobirdsfly/Hentai-Park",
   "magnitudedev/magnitude",
   "pingdotgg/t3code"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #3 twobirdsfly/Hentai-Park｜前5：orca +19,912 / Argus +11,207 / Hentai-Park +9,958 / magnitude +8,410 / t3code +8,380",
+   "link": "https://github.com/twobirdsfly/Hentai-Park",
+   "guid": "Dec 7, 2026 – Dec 13, 2026|top5|twobirdsfly/Hentai-Park",
+   "pubDate": "Tue, 15 Dec 2026 10:54:28 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,912 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,207 ★<br>#3 <a href='https://github.com/twobirdsfly/Hentai-Park'>twobirdsfly/Hentai-Park</a> +9,958 ★ ← 新进<br>#4 <a href='https://github.com/magnitudedev/magnitude'>magnitudedev/magnitude</a> +8,410 ★<br>#5 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,380 ★<br><br>统计窗口：Dec 7, 2026 – Dec 13, 2026<br>当前排名：#3<br>统计期内新增星：+9,958<br>总星数：15,698<br><a href='https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;Date'>Star History 曲线</a> · <a href='https://github.com/twobirdsfly/Hentai-Park'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 rokartur/rscode（+4,452 ★）",
+   "link": "https://github.com/rokartur/rscode",
+   "guid": "Dec 7, 2026 – Dec 13, 2026|new|rokartur/rscode",
+   "pubDate": "Tue, 15 Dec 2026 10:54:28 +0000",
+   "desc": "统计窗口：Dec 7, 2026 – Dec 13, 2026<br>当前排名：#19<br>统计期内新增星：+4,452<br>总星数：9,146<br><a href='https://www.star-history.com/#rokartur/rscode&amp;Date'>Star History 曲线</a> · <a href='https://github.com/rokartur/rscode'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #17 BitterSecurity/Decepticon（+4,544 ★）",
+   "link": "https://github.com/BitterSecurity/Decepticon",
+   "guid": "Dec 7, 2026 – Dec 13, 2026|new|BitterSecurity/Decepticon",
+   "pubDate": "Tue, 15 Dec 2026 10:54:28 +0000",
+   "desc": "统计窗口：Dec 7, 2026 – Dec 13, 2026<br>当前排名：#17<br>统计期内新增星：+4,544<br>总星数：14,230<br><a href='https://www.star-history.com/#BitterSecurity/Decepticon&amp;Date'>Star History 曲线</a> · <a href='https://github.com/BitterSecurity/Decepticon'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #16 mksglu/context-mode（+4,698 ★）",
+   "link": "https://github.com/mksglu/context-mode",
+   "guid": "Dec 7, 2026 – Dec 13, 2026|new|mksglu/context-mode",
+   "pubDate": "Tue, 15 Dec 2026 10:54:28 +0000",
+   "desc": "统计窗口：Dec 7, 2026 – Dec 13, 2026<br>当前排名：#16<br>统计期内新增星：+4,698<br>总星数：40,553<br><a href='https://www.star-history.com/#mksglu/context-mode&amp;Date'>Star History 曲线</a> · <a href='https://github.com/mksglu/context-mode'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #2 Ray-lea/Argus｜前5：orca +19,784 / Argus +10,921 / Strata +9,639 / magnitude +8,720 / t3code +8,167",
    "link": "https://github.com/Ray-lea/Argus",
@@ -701,41 +729,13 @@
    "guid": "Oct 30, 2026 – Nov 5, 2026|new|NVIDIA/auto-ontology",
    "pubDate": "Fri, 06 Nov 2026 19:59:51 +0000",
    "desc": "统计窗口：Oct 30, 2026 – Nov 5, 2026<br>当前排名：#12<br>统计期内新增星：+7,338<br>总星数：8,604<br><a href='https://www.star-history.com/#NVIDIA/auto-ontology&amp;Date'>Star History 曲线</a> · <a href='https://github.com/NVIDIA/auto-ontology'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 thedotmack/claude-mem｜前5：rea +28,729 / t3code +15,908 / agent-desktop +13,998 / impeccable +9,841 / claude-mem +9,190",
-   "link": "https://github.com/thedotmack/claude-mem",
-   "guid": "Oct 29, 2026 – Nov 4, 2026|top5|thedotmack/claude-mem",
-   "pubDate": "Thu, 05 Nov 2026 20:44:07 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +28,729 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +15,908 ★<br>#3 <a href='https://github.com/vercel-labs/agent-desktop'>vercel-labs/agent-desktop</a> +13,998 ★<br>#4 <a href='https://github.com/pbakaus/impeccable'>pbakaus/impeccable</a> +9,841 ★<br>#5 <a href='https://github.com/thedotmack/claude-mem'>thedotmack/claude-mem</a> +9,190 ★ ← 新进<br><br>统计窗口：Oct 29, 2026 – Nov 4, 2026<br>当前排名：#5<br>统计期内新增星：+9,190<br>总星数：113,390<br><a href='https://www.star-history.com/#thedotmack/claude-mem&amp;Date'>Star History 曲线</a> · <a href='https://github.com/thedotmack/claude-mem'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #16 JiaFeiMiao-K-Cat/DiscImageStudio（+6,844 ★）",
-   "link": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
-   "guid": "Oct 29, 2026 – Nov 4, 2026|new|JiaFeiMiao-K-Cat/DiscImageStudio",
-   "pubDate": "Thu, 05 Nov 2026 20:44:07 +0000",
-   "desc": "统计窗口：Oct 29, 2026 – Nov 4, 2026<br>当前排名：#16<br>统计期内新增星：+6,844<br>总星数：7,122<br><a href='https://www.star-history.com/#JiaFeiMiao-K-Cat/DiscImageStudio&amp;Date'>Star History 曲线</a> · <a href='https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #13 D4Vinci/Scrapling（+6,920 ★）",
-   "link": "https://github.com/D4Vinci/Scrapling",
-   "guid": "Oct 29, 2026 – Nov 4, 2026|new|D4Vinci/Scrapling",
-   "pubDate": "Thu, 05 Nov 2026 20:44:07 +0000",
-   "desc": "统计窗口：Oct 29, 2026 – Nov 4, 2026<br>当前排名：#13<br>统计期内新增星：+6,920<br>总星数：97,658<br><a href='https://www.star-history.com/#D4Vinci/Scrapling&amp;Date'>Star History 曲线</a> · <a href='https://github.com/D4Vinci/Scrapling'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #3 vercel-labs/agent-desktop｜前5：rea +30,252 / t3code +14,179 / agent-desktop +11,714 / impeccable +11,031 / cleanyourtv +9,338",
-   "link": "https://github.com/vercel-labs/agent-desktop",
-   "guid": "Oct 28, 2026 – Nov 3, 2026|top5|vercel-labs/agent-desktop",
-   "pubDate": "Wed, 04 Nov 2026 20:28:35 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +30,252 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +14,179 ★<br>#3 <a href='https://github.com/vercel-labs/agent-desktop'>vercel-labs/agent-desktop</a> +11,714 ★ ← 新进<br>#4 <a href='https://github.com/pbakaus/impeccable'>pbakaus/impeccable</a> +11,031 ★<br>#5 <a href='https://github.com/Gathin23/cleanyourtv'>Gathin23/cleanyourtv</a> +9,338 ★<br><br>统计窗口：Oct 28, 2026 – Nov 3, 2026<br>当前排名：#3<br>统计期内新增星：+11,714<br>总星数：14,473<br><a href='https://www.star-history.com/#vercel-labs/agent-desktop&amp;Date'>Star History 曲线</a> · <a href='https://github.com/vercel-labs/agent-desktop'>GitHub</a>"
   }
  ],
- "source_hash": "8cfa9fec095d622097266dd1f67984b07dc8becc0ff5de54497ed6296165e065",
+ "source_hash": "5c7c4b3639abbc4d1fb696dd664d8d80ea7b60f81457e322cd28f0cb4630cb82",
  "window_guids": [
-  "Dec 6, 2026 – Dec 12, 2026|new|Ray-lea/Argus",
-  "Dec 6, 2026 – Dec 12, 2026|new|cloudflare/security-audit-skill",
-  "Dec 6, 2026 – Dec 12, 2026|new|heygen-com/hyperframes",
-  "Dec 6, 2026 – Dec 12, 2026|top5|Ray-lea/Argus"
+  "Dec 7, 2026 – Dec 13, 2026|new|BitterSecurity/Decepticon",
+  "Dec 7, 2026 – Dec 13, 2026|new|mksglu/context-mode",
+  "Dec 7, 2026 – Dec 13, 2026|new|rokartur/rscode",
+  "Dec 7, 2026 – Dec 13, 2026|top5|twobirdsfly/Hentai-Park"
  ]
 }
