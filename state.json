@@ -1,35 +1,49 @@
 {
- "window": "Dec 7, 2026 – Dec 13, 2026",
+ "window": "Dec 8, 2026 – Dec 14, 2026",
  "top20": [
   "stablyai/orca",
   "Ray-lea/Argus",
   "twobirdsfly/Hentai-Park",
-  "magnitudedev/magnitude",
   "pingdotgg/t3code",
-  "Niko1221/Strata",
   "hindsightai/hindsight",
-  "morluto/rea",
-  "BaaRai/ARTEX",
-  "DietrichGebert/ponytail",
   "heygen-com/hyperframes",
-  "mattpocock/skills",
-  "tt-a1i/archify",
-  "langbot-app/LangBot",
-  "affaan-m/ECC",
+  "rokartur/rscode",
+  "magnitudedev/magnitude",
+  "BaaRai/ARTEX",
+  "morluto/rea",
+  "Niko1221/Strata",
+  "DietrichGebert/ponytail",
   "mksglu/context-mode",
   "BitterSecurity/Decepticon",
+  "mattpocock/skills",
+  "microsoft/FreeHand",
+  "langbot-app/LangBot",
+  "tt-a1i/archify",
   "cloudflare/security-audit-skill",
-  "rokartur/rscode",
-  "RinDig/icm-architect"
+  "affaan-m/ECC"
  ],
  "top5": [
   "stablyai/orca",
   "Ray-lea/Argus",
   "twobirdsfly/Hentai-Park",
-  "magnitudedev/magnitude",
-  "pingdotgg/t3code"
+  "pingdotgg/t3code",
+  "hindsightai/hindsight"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 hindsightai/hindsight｜前5：orca +19,891 / Argus +11,793 / Hentai-Park +11,162 / t3code +8,491 / hindsight +8,275",
+   "link": "https://github.com/hindsightai/hindsight",
+   "guid": "Dec 8, 2026 – Dec 14, 2026|top5|hindsightai/hindsight",
+   "pubDate": "Wed, 16 Dec 2026 06:41:04 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,891 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,793 ★<br>#3 <a href='https://github.com/twobirdsfly/Hentai-Park'>twobirdsfly/Hentai-Park</a> +11,162 ★<br>#4 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,491 ★<br>#5 <a href='https://github.com/hindsightai/hindsight'>hindsightai/hindsight</a> +8,275 ★ ← 新进<br><br>统计窗口：Dec 8, 2026 – Dec 14, 2026<br>当前排名：#5<br>统计期内新增星：+8,275<br>总星数：73,749<br><a href='https://www.star-history.com/#hindsightai/hindsight&amp;Date'>Star History 曲线</a> · <a href='https://github.com/hindsightai/hindsight'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #16 microsoft/FreeHand（+5,283 ★）",
+   "link": "https://github.com/microsoft/FreeHand",
+   "guid": "Dec 8, 2026 – Dec 14, 2026|new|microsoft/FreeHand",
+   "pubDate": "Wed, 16 Dec 2026 06:41:04 +0000",
+   "desc": "统计窗口：Dec 8, 2026 – Dec 14, 2026<br>当前排名：#16<br>统计期内新增星：+5,283<br>总星数：12,333<br><a href='https://www.star-history.com/#microsoft/FreeHand&amp;Date'>Star History 曲线</a> · <a href='https://github.com/microsoft/FreeHand'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #3 twobirdsfly/Hentai-Park｜前5：orca +19,912 / Argus +11,207 / Hentai-Park +9,958 / magnitude +8,410 / t3code +8,380",
    "link": "https://github.com/twobirdsfly/Hentai-Park",
@@ -715,27 +729,11 @@
    "guid": "Oct 30, 2026 – Nov 5, 2026|top5|mattpocock/skills",
    "pubDate": "Fri, 06 Nov 2026 19:59:51 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +27,195 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +16,705 ★<br>#3 <a href='https://github.com/vercel-labs/agent-desktop'>vercel-labs/agent-desktop</a> +15,586 ★<br>#4 <a href='https://github.com/mattpocock/skills'>mattpocock/skills</a> +9,288 ★ ← 新进<br>#5 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +9,246 ★<br><br>统计窗口：Oct 30, 2026 – Nov 5, 2026<br>当前排名：#4<br>统计期内新增星：+9,288<br>总星数：316,338<br><a href='https://www.star-history.com/#mattpocock/skills&amp;Date'>Star History 曲线</a> · <a href='https://github.com/mattpocock/skills'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #19 milind-soni/OpenMausBot（+6,244 ★）",
-   "link": "https://github.com/milind-soni/OpenMausBot",
-   "guid": "Oct 30, 2026 – Nov 5, 2026|new|milind-soni/OpenMausBot",
-   "pubDate": "Fri, 06 Nov 2026 19:59:51 +0000",
-   "desc": "统计窗口：Oct 30, 2026 – Nov 5, 2026<br>当前排名：#19<br>统计期内新增星：+6,244<br>总星数：14,765<br><a href='https://www.star-history.com/#milind-soni/OpenMausBot&amp;Date'>Star History 曲线</a> · <a href='https://github.com/milind-soni/OpenMausBot'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #12 NVIDIA/auto-ontology（+7,338 ★）",
-   "link": "https://github.com/NVIDIA/auto-ontology",
-   "guid": "Oct 30, 2026 – Nov 5, 2026|new|NVIDIA/auto-ontology",
-   "pubDate": "Fri, 06 Nov 2026 19:59:51 +0000",
-   "desc": "统计窗口：Oct 30, 2026 – Nov 5, 2026<br>当前排名：#12<br>统计期内新增星：+7,338<br>总星数：8,604<br><a href='https://www.star-history.com/#NVIDIA/auto-ontology&amp;Date'>Star History 曲线</a> · <a href='https://github.com/NVIDIA/auto-ontology'>GitHub</a>"
   }
  ],
- "source_hash": "5c7c4b3639abbc4d1fb696dd664d8d80ea7b60f81457e322cd28f0cb4630cb82",
+ "source_hash": "4a92783127b71090d1a9280457aeaa44c5a5e961d019d2a14943917d539ed8d7",
  "window_guids": [
-  "Dec 7, 2026 – Dec 13, 2026|new|BitterSecurity/Decepticon",
-  "Dec 7, 2026 – Dec 13, 2026|new|mksglu/context-mode",
-  "Dec 7, 2026 – Dec 13, 2026|new|rokartur/rscode",
-  "Dec 7, 2026 – Dec 13, 2026|top5|twobirdsfly/Hentai-Park"
+  "Dec 8, 2026 – Dec 14, 2026|new|microsoft/FreeHand",
+  "Dec 8, 2026 – Dec 14, 2026|top5|hindsightai/hindsight"
  ]
 }
