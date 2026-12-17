@@ -1,35 +1,56 @@
 {
- "window": "Dec 9, 2026 – Dec 15, 2026",
+ "window": "Dec 10, 2026 – Dec 16, 2026",
  "top20": [
   "stablyai/orca",
   "twobirdsfly/Hentai-Park",
+  "tiann/iDroid",
   "Ray-lea/Argus",
   "heygen-com/hyperframes",
   "rokartur/rscode",
-  "pingdotgg/t3code",
+  "Koimsurai/Arke",
   "BaaRai/ARTEX",
+  "pingdotgg/t3code",
   "BitterSecurity/Decepticon",
   "morluto/rea",
-  "hindsightai/hindsight",
-  "magnitudedev/magnitude",
   "DietrichGebert/ponytail",
-  "Niko1221/Strata",
   "mksglu/context-mode",
   "mattpocock/skills",
-  "langbot-app/LangBot",
+  "magnitudedev/magnitude",
+  "Niko1221/Strata",
+  "hindsightai/hindsight",
   "tt-a1i/archify",
   "cloudflare/security-audit-skill",
-  "affaan-m/ECC",
-  "NousResearch/hermes-agent"
+  "langbot-app/LangBot"
  ],
  "top5": [
   "stablyai/orca",
   "twobirdsfly/Hentai-Park",
+  "tiann/iDroid",
   "Ray-lea/Argus",
-  "heygen-com/hyperframes",
-  "rokartur/rscode"
+  "heygen-com/hyperframes"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #3 tiann/iDroid｜前5：orca +19,712 / Hentai-Park +13,032 / iDroid +12,338 / Argus +11,867 / hyperframes +11,190",
+   "link": "https://github.com/tiann/iDroid",
+   "guid": "Dec 10, 2026 – Dec 16, 2026|top5|tiann/iDroid",
+   "pubDate": "Thu, 17 Dec 2026 18:31:39 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,712 ★<br>#2 <a href='https://github.com/twobirdsfly/Hentai-Park'>twobirdsfly/Hentai-Park</a> +13,032 ★<br>#3 <a href='https://github.com/tiann/iDroid'>tiann/iDroid</a> +12,338 ★ ← 新进<br>#4 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,867 ★<br>#5 <a href='https://github.com/heygen-com/hyperframes'>heygen-com/hyperframes</a> +11,190 ★<br><br>统计窗口：Dec 10, 2026 – Dec 16, 2026<br>当前排名：#3<br>统计期内新增星：+12,338<br>总星数：15,251<br><a href='https://www.star-history.com/#tiann/iDroid&amp;Date'>Star History 曲线</a> · <a href='https://github.com/tiann/iDroid'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #7 Koimsurai/Arke（+9,295 ★）",
+   "link": "https://github.com/Koimsurai/Arke",
+   "guid": "Dec 10, 2026 – Dec 16, 2026|new|Koimsurai/Arke",
+   "pubDate": "Thu, 17 Dec 2026 18:31:39 +0000",
+   "desc": "统计窗口：Dec 10, 2026 – Dec 16, 2026<br>当前排名：#7<br>统计期内新增星：+9,295<br>总星数：16,906<br><a href='https://www.star-history.com/#Koimsurai/Arke&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Koimsurai/Arke'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #3 tiann/iDroid（+12,338 ★）",
+   "link": "https://github.com/tiann/iDroid",
+   "guid": "Dec 10, 2026 – Dec 16, 2026|new|tiann/iDroid",
+   "pubDate": "Thu, 17 Dec 2026 18:31:39 +0000",
+   "desc": "统计窗口：Dec 10, 2026 – Dec 16, 2026<br>当前排名：#3<br>统计期内新增星：+12,338<br>总星数：15,251<br><a href='https://www.star-history.com/#tiann/iDroid&amp;Date'>Star History 曲线</a> · <a href='https://github.com/tiann/iDroid'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #5 rokartur/rscode｜前5：orca +19,819 / Hentai-Park +12,327 / Argus +12,014 / hyperframes +9,895 / rscode +9,668",
    "link": "https://github.com/rokartur/rscode",
@@ -708,33 +729,12 @@
    "guid": "Nov 2, 2026 – Nov 8, 2026|new|DietrichGebert/ponytail",
    "pubDate": "Mon, 09 Nov 2026 23:03:42 +0000",
    "desc": "统计窗口：Nov 2, 2026 – Nov 8, 2026<br>当前排名：#20<br>统计期内新增星：+4,946<br>总星数：187,546<br><a href='https://www.star-history.com/#DietrichGebert/ponytail&amp;Date'>Star History 曲线</a> · <a href='https://github.com/DietrichGebert/ponytail'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 sherlock-project/sherlock（+5,933 ★）",
-   "link": "https://github.com/sherlock-project/sherlock",
-   "guid": "Nov 1, 2026 – Nov 7, 2026|new|sherlock-project/sherlock",
-   "pubDate": "Sun, 08 Nov 2026 18:24:30 +0000",
-   "desc": "统计窗口：Nov 1, 2026 – Nov 7, 2026<br>当前排名：#17<br>统计期内新增星：+5,933<br>总星数：99,764<br><a href='https://www.star-history.com/#sherlock-project/sherlock&amp;Date'>Star History 曲线</a> · <a href='https://github.com/sherlock-project/sherlock'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 DietrichGebert/ponytail（+5,124 ★）",
-   "link": "https://github.com/DietrichGebert/ponytail",
-   "guid": "Oct 31, 2026 – Nov 6, 2026|new|DietrichGebert/ponytail",
-   "pubDate": "Sat, 07 Nov 2026 18:07:45 +0000",
-   "desc": "统计窗口：Oct 31, 2026 – Nov 6, 2026<br>当前排名：#20<br>统计期内新增星：+5,124<br>总星数：186,196<br><a href='https://www.star-history.com/#DietrichGebert/ponytail&amp;Date'>Star History 曲线</a> · <a href='https://github.com/DietrichGebert/ponytail'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #19 sindresorhus/awesome（+5,293 ★）",
-   "link": "https://github.com/sindresorhus/awesome",
-   "guid": "Oct 31, 2026 – Nov 6, 2026|new|sindresorhus/awesome",
-   "pubDate": "Sat, 07 Nov 2026 18:07:45 +0000",
-   "desc": "统计窗口：Oct 31, 2026 – Nov 6, 2026<br>当前排名：#19<br>统计期内新增星：+5,293<br>总星数：532,943<br><a href='https://www.star-history.com/#sindresorhus/awesome&amp;Date'>Star History 曲线</a> · <a href='https://github.com/sindresorhus/awesome'>GitHub</a>"
   }
  ],
- "source_hash": "fbb154f54939e44a36110e3390e6bf91effd8e099126fd6b51716ac20a325da0",
+ "source_hash": "67f4012077145fde1015a8544d145bd0b8a7ea011772bfe09b64117718b6eba9",
  "window_guids": [
-  "Dec 9, 2026 – Dec 15, 2026|new|NousResearch/hermes-agent",
-  "Dec 9, 2026 – Dec 15, 2026|top5|heygen-com/hyperframes",
-  "Dec 9, 2026 – Dec 15, 2026|top5|rokartur/rscode"
+  "Dec 10, 2026 – Dec 16, 2026|new|Koimsurai/Arke",
+  "Dec 10, 2026 – Dec 16, 2026|new|tiann/iDroid",
+  "Dec 10, 2026 – Dec 16, 2026|top5|tiann/iDroid"
  ]
 }
