@@ -20,9 +20,18 @@
   "4368",
   "4379",
   "4380",
-  "4397"
+  "4397",
+  "4459"
  ],
  "items": [
+  {
+   "title": "🆕 黄瓜吧",
+   "link": "https://fuliba123.com/sites/4459.html",
+   "guid": "fuliba123-site-4459",
+   "pubDate": "Fri, 18 Dec 2026 06:09:35 +0000",
+   "desc": "<strong>黄瓜吧</strong><br>黄瓜是绿色的<br><br>🔗 外部链接：<a href='https://www.huangguaba.com/'>https://www.huangguaba.com/</a><br>📄 详情页面：<a href='https://fuliba123.com/sites/4459.html'>https://fuliba123.com/sites/4459.html</a>",
+   "discovered_at": "2026-12-18T06:09:35.838134+00:00"
+  },
   {
    "title": "🆕 集词云",
    "link": "https://fuliba123.com/sites/4397.html",
@@ -192,6 +201,6 @@
    "discovered_at": "2026-11-12T00:18:31.060637+00:00"
   }
  ],
- "last_fetch": "2026-12-17T18:16:01.830288+00:00",
+ "last_fetch": "2026-12-18T06:09:35.838134+00:00",
  "seeded_count": 20
 }
