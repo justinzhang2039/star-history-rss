@@ -1,35 +1,42 @@
 {
- "window": "Dec 11, 2026 – Dec 17, 2026",
+ "window": "Dec 12, 2026 – Dec 18, 2026",
  "top20": [
   "stablyai/orca",
-  "twobirdsfly/Hentai-Park",
-  "heygen-com/hyperframes",
   "rokartur/rscode",
+  "heygen-com/hyperframes",
   "Ray-lea/Argus",
-  "tiann/iDroid",
+  "twobirdsfly/Hentai-Park",
   "BitterSecurity/Decepticon",
+  "gelenmedya/rustyfiles",
   "Koimsurai/Arke",
   "BaaRai/ARTEX",
   "pingdotgg/t3code",
+  "tiann/iDroid",
   "morluto/rea",
-  "DietrichGebert/ponytail",
   "mattpocock/skills",
+  "DietrichGebert/ponytail",
   "mksglu/context-mode",
   "Niko1221/Strata",
   "magnitudedev/magnitude",
-  "hindsightai/hindsight",
+  "obra/superpowers",
   "tt-a1i/archify",
-  "cloudflare/security-audit-skill",
-  "obra/superpowers"
+  "hindsightai/hindsight"
  ],
  "top5": [
   "stablyai/orca",
-  "twobirdsfly/Hentai-Park",
-  "heygen-com/hyperframes",
   "rokartur/rscode",
-  "Ray-lea/Argus"
+  "heygen-com/hyperframes",
+  "Ray-lea/Argus",
+  "twobirdsfly/Hentai-Park"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #7 gelenmedya/rustyfiles（+8,696 ★）",
+   "link": "https://github.com/gelenmedya/rustyfiles",
+   "guid": "Dec 12, 2026 – Dec 18, 2026|new|gelenmedya/rustyfiles",
+   "pubDate": "Sat, 19 Dec 2026 17:44:26 +0000",
+   "desc": "统计窗口：Dec 12, 2026 – Dec 18, 2026<br>当前排名：#7<br>统计期内新增星：+8,696<br>总星数：15,426<br><a href='https://www.star-history.com/#gelenmedya/rustyfiles&amp;Date'>Star History 曲线</a> · <a href='https://github.com/gelenmedya/rustyfiles'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #4 rokartur/rscode｜前5：orca +19,285 / Hentai-Park +13,084 / hyperframes +11,450 / rscode +11,415 / Argus +11,407",
    "link": "https://github.com/rokartur/rscode",
@@ -722,18 +729,10 @@
    "guid": "Nov 3, 2026 – Nov 9, 2026|new|meta/astryx",
    "pubDate": "Tue, 10 Nov 2026 20:30:32 +0000",
    "desc": "统计窗口：Nov 3, 2026 – Nov 9, 2026<br>当前排名：#13<br>统计期内新增星：+7,170<br>总星数：22,113<br><a href='https://www.star-history.com/#meta/astryx&amp;Date'>Star History 曲线</a> · <a href='https://github.com/meta/astryx'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #12 deepseek-ai/dsh-superagent-prototype（+7,248 ★）",
-   "link": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-   "guid": "Nov 3, 2026 – Nov 9, 2026|new|deepseek-ai/dsh-superagent-prototype",
-   "pubDate": "Tue, 10 Nov 2026 20:30:32 +0000",
-   "desc": "统计窗口：Nov 3, 2026 – Nov 9, 2026<br>当前排名：#12<br>统计期内新增星：+7,248<br>总星数：22,124<br><a href='https://www.star-history.com/#deepseek-ai/dsh-superagent-prototype&amp;Date'>Star History 曲线</a> · <a href='https://github.com/deepseek-ai/dsh-superagent-prototype'>GitHub</a>"
   }
  ],
- "source_hash": "8c8b567221788303abf64d06e432cf2bc591172c82fb233adcc8939d48811dd2",
+ "source_hash": "b78931df6ae8b55a3027c02c1115544e1fae0123f79d7545869ca5cb50a4dbf5",
  "window_guids": [
-  "Dec 11, 2026 – Dec 17, 2026|new|obra/superpowers",
-  "Dec 11, 2026 – Dec 17, 2026|top5|rokartur/rscode"
+  "Dec 12, 2026 – Dec 18, 2026|new|gelenmedya/rustyfiles"
  ]
 }
