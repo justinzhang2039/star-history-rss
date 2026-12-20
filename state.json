@@ -1,35 +1,49 @@
 {
- "window": "Dec 12, 2026 – Dec 18, 2026",
+ "window": "Dec 13, 2026 – Dec 19, 2026",
  "top20": [
   "stablyai/orca",
   "rokartur/rscode",
-  "heygen-com/hyperframes",
   "Ray-lea/Argus",
   "twobirdsfly/Hentai-Park",
+  "heygen-com/hyperframes",
   "BitterSecurity/Decepticon",
-  "gelenmedya/rustyfiles",
   "Koimsurai/Arke",
-  "BaaRai/ARTEX",
+  "gelenmedya/rustyfiles",
   "pingdotgg/t3code",
-  "tiann/iDroid",
   "morluto/rea",
   "mattpocock/skills",
+  "BaaRai/ARTEX",
+  "tiann/iDroid",
   "DietrichGebert/ponytail",
   "mksglu/context-mode",
   "Niko1221/Strata",
   "magnitudedev/magnitude",
+  "shanraisshan/claude-code-best-practice",
   "obra/superpowers",
-  "tt-a1i/archify",
-  "hindsightai/hindsight"
+  "debpalash/VoiceStudio"
  ],
  "top5": [
   "stablyai/orca",
   "rokartur/rscode",
-  "heygen-com/hyperframes",
   "Ray-lea/Argus",
-  "twobirdsfly/Hentai-Park"
+  "twobirdsfly/Hentai-Park",
+  "heygen-com/hyperframes"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #20 debpalash/VoiceStudio（+4,186 ★）",
+   "link": "https://github.com/debpalash/VoiceStudio",
+   "guid": "Dec 13, 2026 – Dec 19, 2026|new|debpalash/VoiceStudio",
+   "pubDate": "Sun, 20 Dec 2026 17:52:11 +0000",
+   "desc": "统计窗口：Dec 13, 2026 – Dec 19, 2026<br>当前排名：#20<br>统计期内新增星：+4,186<br>总星数：130,913<br><a href='https://www.star-history.com/#debpalash/VoiceStudio&amp;Date'>Star History 曲线</a> · <a href='https://github.com/debpalash/VoiceStudio'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 shanraisshan/claude-code-best-practice（+4,376 ★）",
+   "link": "https://github.com/shanraisshan/claude-code-best-practice",
+   "guid": "Dec 13, 2026 – Dec 19, 2026|new|shanraisshan/claude-code-best-practice",
+   "pubDate": "Sun, 20 Dec 2026 17:52:11 +0000",
+   "desc": "统计窗口：Dec 13, 2026 – Dec 19, 2026<br>当前排名：#18<br>统计期内新增星：+4,376<br>总星数：74,276<br><a href='https://www.star-history.com/#shanraisshan/claude-code-best-practice&amp;Date'>Star History 曲线</a> · <a href='https://github.com/shanraisshan/claude-code-best-practice'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #7 gelenmedya/rustyfiles（+8,696 ★）",
    "link": "https://github.com/gelenmedya/rustyfiles",
@@ -715,24 +729,11 @@
    "guid": "Nov 4, 2026 – Nov 10, 2026|new|anomalyco/rune",
    "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
    "desc": "统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#15<br>统计期内新增星：+5,875<br>总星数：6,566<br><a href='https://www.star-history.com/#anomalyco/rune&amp;Date'>Star History 曲线</a> · <a href='https://github.com/anomalyco/rune'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #2 sherlock-project/sherlock｜前5：rea +24,468 / sherlock +12,462 / t3code +12,099 / security-audit-skill +10,897 / auto-ontology +10,077",
-   "link": "https://github.com/sherlock-project/sherlock",
-   "guid": "Nov 3, 2026 – Nov 9, 2026|top5|sherlock-project/sherlock",
-   "pubDate": "Tue, 10 Nov 2026 20:30:32 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +24,468 ★<br>#2 <a href='https://github.com/sherlock-project/sherlock'>sherlock-project/sherlock</a> +12,462 ★ ← 新进<br>#3 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +12,099 ★<br>#4 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +10,897 ★<br>#5 <a href='https://github.com/NVIDIA/auto-ontology'>NVIDIA/auto-ontology</a> +10,077 ★<br><br>统计窗口：Nov 3, 2026 – Nov 9, 2026<br>当前排名：#2<br>统计期内新增星：+12,462<br>总星数：108,578<br><a href='https://www.star-history.com/#sherlock-project/sherlock&amp;Date'>Star History 曲线</a> · <a href='https://github.com/sherlock-project/sherlock'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #13 meta/astryx（+7,170 ★）",
-   "link": "https://github.com/meta/astryx",
-   "guid": "Nov 3, 2026 – Nov 9, 2026|new|meta/astryx",
-   "pubDate": "Tue, 10 Nov 2026 20:30:32 +0000",
-   "desc": "统计窗口：Nov 3, 2026 – Nov 9, 2026<br>当前排名：#13<br>统计期内新增星：+7,170<br>总星数：22,113<br><a href='https://www.star-history.com/#meta/astryx&amp;Date'>Star History 曲线</a> · <a href='https://github.com/meta/astryx'>GitHub</a>"
   }
  ],
- "source_hash": "b78931df6ae8b55a3027c02c1115544e1fae0123f79d7545869ca5cb50a4dbf5",
+ "source_hash": "45ef5ecb33297fa737092924b8e66805556aa2eb82e13536856dfce5d526fd3c",
  "window_guids": [
-  "Dec 12, 2026 – Dec 18, 2026|new|gelenmedya/rustyfiles"
+  "Dec 13, 2026 – Dec 19, 2026|new|debpalash/VoiceStudio",
+  "Dec 13, 2026 – Dec 19, 2026|new|shanraisshan/claude-code-best-practice"
  ]
 }
