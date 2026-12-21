@@ -1,35 +1,49 @@
 {
- "window": "Dec 13, 2026 – Dec 19, 2026",
+ "window": "Dec 14, 2026 – Dec 20, 2026",
  "top20": [
   "stablyai/orca",
-  "rokartur/rscode",
   "Ray-lea/Argus",
   "twobirdsfly/Hentai-Park",
   "heygen-com/hyperframes",
-  "BitterSecurity/Decepticon",
   "Koimsurai/Arke",
-  "gelenmedya/rustyfiles",
-  "pingdotgg/t3code",
-  "morluto/rea",
+  "BitterSecurity/Decepticon",
+  "rokartur/rscode",
   "mattpocock/skills",
+  "gelenmedya/rustyfiles",
+  "morluto/rea",
+  "pingdotgg/t3code",
   "BaaRai/ARTEX",
   "tiann/iDroid",
+  "Leonxlnx/cinetic",
   "DietrichGebert/ponytail",
-  "mksglu/context-mode",
-  "Niko1221/Strata",
-  "magnitudedev/magnitude",
+  "debpalash/VoiceStudio",
   "shanraisshan/claude-code-best-practice",
+  "magnitudedev/magnitude",
   "obra/superpowers",
-  "debpalash/VoiceStudio"
+  "Niko1221/Strata"
  ],
  "top5": [
   "stablyai/orca",
-  "rokartur/rscode",
   "Ray-lea/Argus",
   "twobirdsfly/Hentai-Park",
-  "heygen-com/hyperframes"
+  "heygen-com/hyperframes",
+  "Koimsurai/Arke"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 Koimsurai/Arke｜前5：orca +19,631 / Argus +11,205 / Hentai-Park +9,289 / hyperframes +9,017 / Arke +8,861",
+   "link": "https://github.com/Koimsurai/Arke",
+   "guid": "Dec 14, 2026 – Dec 20, 2026|top5|Koimsurai/Arke",
+   "pubDate": "Mon, 21 Dec 2026 21:45:15 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,631 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,205 ★<br>#3 <a href='https://github.com/twobirdsfly/Hentai-Park'>twobirdsfly/Hentai-Park</a> +9,289 ★<br>#4 <a href='https://github.com/heygen-com/hyperframes'>heygen-com/hyperframes</a> +9,017 ★<br>#5 <a href='https://github.com/Koimsurai/Arke'>Koimsurai/Arke</a> +8,861 ★ ← 新进<br><br>统计窗口：Dec 14, 2026 – Dec 20, 2026<br>当前排名：#5<br>统计期内新增星：+8,861<br>总星数：22,720<br><a href='https://www.star-history.com/#Koimsurai/Arke&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Koimsurai/Arke'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #14 Leonxlnx/cinetic（+5,705 ★）",
+   "link": "https://github.com/Leonxlnx/cinetic",
+   "guid": "Dec 14, 2026 – Dec 20, 2026|new|Leonxlnx/cinetic",
+   "pubDate": "Mon, 21 Dec 2026 21:45:15 +0000",
+   "desc": "统计窗口：Dec 14, 2026 – Dec 20, 2026<br>当前排名：#14<br>统计期内新增星：+5,705<br>总星数：8,486<br><a href='https://www.star-history.com/#Leonxlnx/cinetic&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Leonxlnx/cinetic'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 debpalash/VoiceStudio（+4,186 ★）",
    "link": "https://github.com/debpalash/VoiceStudio",
@@ -715,25 +729,11 @@
    "guid": "Nov 4, 2026 – Nov 10, 2026|new|yetone/magpie",
    "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
    "desc": "统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#18<br>统计期内新增星：+4,982<br>总星数：34,623<br><a href='https://www.star-history.com/#yetone/magpie&amp;Date'>Star History 曲线</a> · <a href='https://github.com/yetone/magpie'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 anthropics/skills（+5,589 ★）",
-   "link": "https://github.com/anthropics/skills",
-   "guid": "Nov 4, 2026 – Nov 10, 2026|new|anthropics/skills",
-   "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
-   "desc": "统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#17<br>统计期内新增星：+5,589<br>总星数：192,938<br><a href='https://www.star-history.com/#anthropics/skills&amp;Date'>Star History 曲线</a> · <a href='https://github.com/anthropics/skills'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #15 anomalyco/rune（+5,875 ★）",
-   "link": "https://github.com/anomalyco/rune",
-   "guid": "Nov 4, 2026 – Nov 10, 2026|new|anomalyco/rune",
-   "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
-   "desc": "统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#15<br>统计期内新增星：+5,875<br>总星数：6,566<br><a href='https://www.star-history.com/#anomalyco/rune&amp;Date'>Star History 曲线</a> · <a href='https://github.com/anomalyco/rune'>GitHub</a>"
   }
  ],
- "source_hash": "45ef5ecb33297fa737092924b8e66805556aa2eb82e13536856dfce5d526fd3c",
+ "source_hash": "9bda195b8954bf22e91c6cf9af04f41625580e355d021adf910267e15b39be13",
  "window_guids": [
-  "Dec 13, 2026 – Dec 19, 2026|new|debpalash/VoiceStudio",
-  "Dec 13, 2026 – Dec 19, 2026|new|shanraisshan/claude-code-best-practice"
+  "Dec 14, 2026 – Dec 20, 2026|new|Leonxlnx/cinetic",
+  "Dec 14, 2026 – Dec 20, 2026|top5|Koimsurai/Arke"
  ]
 }
