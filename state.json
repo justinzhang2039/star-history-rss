@@ -1,35 +1,56 @@
 {
- "window": "Dec 14, 2026 – Dec 20, 2026",
+ "window": "Dec 15, 2026 – Dec 21, 2026",
  "top20": [
   "stablyai/orca",
   "Ray-lea/Argus",
-  "twobirdsfly/Hentai-Park",
-  "heygen-com/hyperframes",
   "Koimsurai/Arke",
+  "twobirdsfly/Hentai-Park",
   "BitterSecurity/Decepticon",
-  "rokartur/rscode",
   "mattpocock/skills",
-  "gelenmedya/rustyfiles",
   "morluto/rea",
+  "Leonxlnx/cinetic",
+  "gelenmedya/rustyfiles",
   "pingdotgg/t3code",
   "BaaRai/ARTEX",
-  "tiann/iDroid",
-  "Leonxlnx/cinetic",
-  "DietrichGebert/ponytail",
+  "NVIDIA/NOCA",
+  "heygen-com/hyperframes",
   "debpalash/VoiceStudio",
+  "google/GNM",
+  "rokartur/rscode",
   "shanraisshan/claude-code-best-practice",
-  "magnitudedev/magnitude",
-  "obra/superpowers",
-  "Niko1221/Strata"
+  "tiann/iDroid",
+  "DietrichGebert/ponytail",
+  "obra/superpowers"
  ],
  "top5": [
   "stablyai/orca",
   "Ray-lea/Argus",
+  "Koimsurai/Arke",
   "twobirdsfly/Hentai-Park",
-  "heygen-com/hyperframes",
-  "Koimsurai/Arke"
+  "BitterSecurity/Decepticon"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 BitterSecurity/Decepticon｜前5：orca +19,471 / Argus +11,509 / Arke +9,079 / Hentai-Park +8,155 / Decepticon +7,822",
+   "link": "https://github.com/BitterSecurity/Decepticon",
+   "guid": "Dec 15, 2026 – Dec 21, 2026|top5|BitterSecurity/Decepticon",
+   "pubDate": "Tue, 22 Dec 2026 19:57:46 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,471 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,509 ★<br>#3 <a href='https://github.com/Koimsurai/Arke'>Koimsurai/Arke</a> +9,079 ★<br>#4 <a href='https://github.com/twobirdsfly/Hentai-Park'>twobirdsfly/Hentai-Park</a> +8,155 ★<br>#5 <a href='https://github.com/BitterSecurity/Decepticon'>BitterSecurity/Decepticon</a> +7,822 ★ ← 新进<br><br>统计窗口：Dec 15, 2026 – Dec 21, 2026<br>当前排名：#5<br>统计期内新增星：+7,822<br>总星数：22,406<br><a href='https://www.star-history.com/#BitterSecurity/Decepticon&amp;Date'>Star History 曲线</a> · <a href='https://github.com/BitterSecurity/Decepticon'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #15 google/GNM（+5,664 ★）",
+   "link": "https://github.com/google/GNM",
+   "guid": "Dec 15, 2026 – Dec 21, 2026|new|google/GNM",
+   "pubDate": "Tue, 22 Dec 2026 19:57:46 +0000",
+   "desc": "统计窗口：Dec 15, 2026 – Dec 21, 2026<br>当前排名：#15<br>统计期内新增星：+5,664<br>总星数：6,274<br><a href='https://www.star-history.com/#google/GNM&amp;Date'>Star History 曲线</a> · <a href='https://github.com/google/GNM'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #12 NVIDIA/NOCA（+6,810 ★）",
+   "link": "https://github.com/NVIDIA/NOCA",
+   "guid": "Dec 15, 2026 – Dec 21, 2026|new|NVIDIA/NOCA",
+   "pubDate": "Tue, 22 Dec 2026 19:57:46 +0000",
+   "desc": "统计窗口：Dec 15, 2026 – Dec 21, 2026<br>当前排名：#12<br>统计期内新增星：+6,810<br>总星数：7,865<br><a href='https://www.star-history.com/#NVIDIA/NOCA&amp;Date'>Star History 曲线</a> · <a href='https://github.com/NVIDIA/NOCA'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #5 Koimsurai/Arke｜前5：orca +19,631 / Argus +11,205 / Hentai-Park +9,289 / hyperframes +9,017 / Arke +8,861",
    "link": "https://github.com/Koimsurai/Arke",
@@ -708,32 +729,12 @@
    "guid": "Nov 7, 2026 – Nov 13, 2026|new|h4ckf0r0day/obscura",
    "pubDate": "Sat, 14 Nov 2026 18:47:17 +0000",
    "desc": "统计窗口：Nov 7, 2026 – Nov 13, 2026<br>当前排名：#16<br>统计期内新增星：+4,722<br>总星数：34,868<br><a href='https://www.star-history.com/#h4ckf0r0day/obscura&amp;Date'>Star History 曲线</a> · <a href='https://github.com/h4ckf0r0day/obscura'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 Gathin23/cleanyourtv（+4,415 ★）",
-   "link": "https://github.com/Gathin23/cleanyourtv",
-   "guid": "Nov 6, 2026 – Nov 12, 2026|new|Gathin23/cleanyourtv",
-   "pubDate": "Fri, 13 Nov 2026 20:33:31 +0000",
-   "desc": "统计窗口：Nov 6, 2026 – Nov 12, 2026<br>当前排名：#20<br>统计期内新增星：+4,415<br>总星数：57,316<br><a href='https://www.star-history.com/#Gathin23/cleanyourtv&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Gathin23/cleanyourtv'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 meta/astryx｜前5：rea +23,286 / sherlock +14,031 / security-audit-skill +11,388 / t3code +11,213 / astryx +9,923",
-   "link": "https://github.com/meta/astryx",
-   "guid": "Nov 4, 2026 – Nov 10, 2026|top5|meta/astryx",
-   "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +23,286 ★<br>#2 <a href='https://github.com/sherlock-project/sherlock'>sherlock-project/sherlock</a> +14,031 ★<br>#3 <a href='https://github.com/cloudflare/security-audit-skill'>cloudflare/security-audit-skill</a> +11,388 ★<br>#4 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +11,213 ★<br>#5 <a href='https://github.com/meta/astryx'>meta/astryx</a> +9,923 ★ ← 新进<br><br>统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#5<br>统计期内新增星：+9,923<br>总星数：24,519<br><a href='https://www.star-history.com/#meta/astryx&amp;Date'>Star History 曲线</a> · <a href='https://github.com/meta/astryx'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #18 yetone/magpie（+4,982 ★）",
-   "link": "https://github.com/yetone/magpie",
-   "guid": "Nov 4, 2026 – Nov 10, 2026|new|yetone/magpie",
-   "pubDate": "Wed, 11 Nov 2026 20:16:22 +0000",
-   "desc": "统计窗口：Nov 4, 2026 – Nov 10, 2026<br>当前排名：#18<br>统计期内新增星：+4,982<br>总星数：34,623<br><a href='https://www.star-history.com/#yetone/magpie&amp;Date'>Star History 曲线</a> · <a href='https://github.com/yetone/magpie'>GitHub</a>"
   }
  ],
- "source_hash": "9bda195b8954bf22e91c6cf9af04f41625580e355d021adf910267e15b39be13",
+ "source_hash": "21f0608d529d54e9e67cc4416b1aeff00c12cc6a22a012112e58ec79e835e8be",
  "window_guids": [
-  "Dec 14, 2026 – Dec 20, 2026|new|Leonxlnx/cinetic",
-  "Dec 14, 2026 – Dec 20, 2026|top5|Koimsurai/Arke"
+  "Dec 15, 2026 – Dec 21, 2026|new|NVIDIA/NOCA",
+  "Dec 15, 2026 – Dec 21, 2026|new|google/GNM",
+  "Dec 15, 2026 – Dec 21, 2026|top5|BitterSecurity/Decepticon"
  ]
 }
