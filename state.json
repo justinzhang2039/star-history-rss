@@ -1,35 +1,56 @@
 {
- "window": "Dec 15, 2026 – Dec 21, 2026",
+ "window": "Dec 16, 2026 – Dec 22, 2026",
  "top20": [
   "stablyai/orca",
   "Ray-lea/Argus",
+  "NVIDIA/NOCA",
   "Koimsurai/Arke",
+  "Leonxlnx/cinetic",
+  "morluto/rea",
+  "mattpocock/skills",
+  "pingdotgg/t3code",
+  "gelenmedya/rustyfiles",
+  "BaaRai/ARTEX",
+  "google/GNM",
   "twobirdsfly/Hentai-Park",
   "BitterSecurity/Decepticon",
-  "mattpocock/skills",
-  "morluto/rea",
-  "Leonxlnx/cinetic",
-  "gelenmedya/rustyfiles",
-  "pingdotgg/t3code",
-  "BaaRai/ARTEX",
-  "NVIDIA/NOCA",
-  "heygen-com/hyperframes",
   "debpalash/VoiceStudio",
-  "google/GNM",
-  "rokartur/rscode",
-  "shanraisshan/claude-code-best-practice",
   "tiann/iDroid",
+  "heygen-com/hyperframes",
+  "shanraisshan/claude-code-best-practice",
+  "openhackai/OpenHack",
   "DietrichGebert/ponytail",
   "obra/superpowers"
  ],
  "top5": [
   "stablyai/orca",
   "Ray-lea/Argus",
+  "NVIDIA/NOCA",
   "Koimsurai/Arke",
-  "twobirdsfly/Hentai-Park",
-  "BitterSecurity/Decepticon"
+  "Leonxlnx/cinetic"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #5 Leonxlnx/cinetic｜前5：orca +19,384 / Argus +11,536 / NOCA +9,657 / Arke +9,006 / cinetic +8,983",
+   "link": "https://github.com/Leonxlnx/cinetic",
+   "guid": "Dec 16, 2026 – Dec 22, 2026|top5|Leonxlnx/cinetic",
+   "pubDate": "Wed, 23 Dec 2026 19:39:00 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,384 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,536 ★<br>#3 <a href='https://github.com/NVIDIA/NOCA'>NVIDIA/NOCA</a> +9,657 ★<br>#4 <a href='https://github.com/Koimsurai/Arke'>Koimsurai/Arke</a> +9,006 ★<br>#5 <a href='https://github.com/Leonxlnx/cinetic'>Leonxlnx/cinetic</a> +8,983 ★ ← 新进<br><br>统计窗口：Dec 16, 2026 – Dec 22, 2026<br>当前排名：#5<br>统计期内新增星：+8,983<br>总星数：11,261<br><a href='https://www.star-history.com/#Leonxlnx/cinetic&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Leonxlnx/cinetic'>GitHub</a>"
+  },
+  {
+   "title": "🔥 新进前5 #3 NVIDIA/NOCA｜前5：orca +19,384 / Argus +11,536 / NOCA +9,657 / Arke +9,006 / cinetic +8,983",
+   "link": "https://github.com/NVIDIA/NOCA",
+   "guid": "Dec 16, 2026 – Dec 22, 2026|top5|NVIDIA/NOCA",
+   "pubDate": "Wed, 23 Dec 2026 19:39:00 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,384 ★<br>#2 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,536 ★<br>#3 <a href='https://github.com/NVIDIA/NOCA'>NVIDIA/NOCA</a> +9,657 ★ ← 新进<br>#4 <a href='https://github.com/Koimsurai/Arke'>Koimsurai/Arke</a> +9,006 ★<br>#5 <a href='https://github.com/Leonxlnx/cinetic'>Leonxlnx/cinetic</a> +8,983 ★<br><br>统计窗口：Dec 16, 2026 – Dec 22, 2026<br>当前排名：#3<br>统计期内新增星：+9,657<br>总星数：10,563<br><a href='https://www.star-history.com/#NVIDIA/NOCA&amp;Date'>Star History 曲线</a> · <a href='https://github.com/NVIDIA/NOCA'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 openhackai/OpenHack（+4,762 ★）",
+   "link": "https://github.com/openhackai/OpenHack",
+   "guid": "Dec 16, 2026 – Dec 22, 2026|new|openhackai/OpenHack",
+   "pubDate": "Wed, 23 Dec 2026 19:39:00 +0000",
+   "desc": "统计窗口：Dec 16, 2026 – Dec 22, 2026<br>当前排名：#18<br>统计期内新增星：+4,762<br>总星数：5,547<br><a href='https://www.star-history.com/#openhackai/OpenHack&amp;Date'>Star History 曲线</a> · <a href='https://github.com/openhackai/OpenHack'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #5 BitterSecurity/Decepticon｜前5：orca +19,471 / Argus +11,509 / Arke +9,079 / Hentai-Park +8,155 / Decepticon +7,822",
    "link": "https://github.com/BitterSecurity/Decepticon",
@@ -708,33 +729,12 @@
    "guid": "Nov 8, 2026 – Nov 14, 2026|new|GoogleChrome/modern-web-guidance-src",
    "pubDate": "Sun, 15 Nov 2026 19:24:59 +0000",
    "desc": "统计窗口：Nov 8, 2026 – Nov 14, 2026<br>当前排名：#12<br>统计期内新增星：+5,108<br>总星数：6,832<br><a href='https://www.star-history.com/#GoogleChrome/modern-web-guidance-src&amp;Date'>Star History 曲线</a> · <a href='https://github.com/GoogleChrome/modern-web-guidance-src'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 ZhuLinsen/daily_stock_analysis（+4,350 ★）",
-   "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "guid": "Nov 7, 2026 – Nov 13, 2026|new|ZhuLinsen/daily_stock_analysis",
-   "pubDate": "Sat, 14 Nov 2026 18:47:17 +0000",
-   "desc": "统计窗口：Nov 7, 2026 – Nov 13, 2026<br>当前排名：#20<br>统计期内新增星：+4,350<br>总星数：71,410<br><a href='https://www.star-history.com/#ZhuLinsen/daily_stock_analysis&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #18 vercel-labs/agent-browser（+4,536 ★）",
-   "link": "https://github.com/vercel-labs/agent-browser",
-   "guid": "Nov 7, 2026 – Nov 13, 2026|new|vercel-labs/agent-browser",
-   "pubDate": "Sat, 14 Nov 2026 18:47:17 +0000",
-   "desc": "统计窗口：Nov 7, 2026 – Nov 13, 2026<br>当前排名：#18<br>统计期内新增星：+4,536<br>总星数：50,614<br><a href='https://www.star-history.com/#vercel-labs/agent-browser&amp;Date'>Star History 曲线</a> · <a href='https://github.com/vercel-labs/agent-browser'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #16 h4ckf0r0day/obscura（+4,722 ★）",
-   "link": "https://github.com/h4ckf0r0day/obscura",
-   "guid": "Nov 7, 2026 – Nov 13, 2026|new|h4ckf0r0day/obscura",
-   "pubDate": "Sat, 14 Nov 2026 18:47:17 +0000",
-   "desc": "统计窗口：Nov 7, 2026 – Nov 13, 2026<br>当前排名：#16<br>统计期内新增星：+4,722<br>总星数：34,868<br><a href='https://www.star-history.com/#h4ckf0r0day/obscura&amp;Date'>Star History 曲线</a> · <a href='https://github.com/h4ckf0r0day/obscura'>GitHub</a>"
   }
  ],
- "source_hash": "21f0608d529d54e9e67cc4416b1aeff00c12cc6a22a012112e58ec79e835e8be",
+ "source_hash": "85ce7a519de23f3f1cd2880c880e83843a79381394b9f207f2c07a2bb6e1c364",
  "window_guids": [
-  "Dec 15, 2026 – Dec 21, 2026|new|NVIDIA/NOCA",
-  "Dec 15, 2026 – Dec 21, 2026|new|google/GNM",
-  "Dec 15, 2026 – Dec 21, 2026|top5|BitterSecurity/Decepticon"
+  "Dec 16, 2026 – Dec 22, 2026|new|openhackai/OpenHack",
+  "Dec 16, 2026 – Dec 22, 2026|top5|Leonxlnx/cinetic",
+  "Dec 16, 2026 – Dec 22, 2026|top5|NVIDIA/NOCA"
  ]
 }
