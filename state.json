@@ -1,35 +1,42 @@
 {
- "window": "Dec 16, 2026 – Dec 22, 2026",
+ "window": "Dec 17, 2026 – Dec 23, 2026",
  "top20": [
   "stablyai/orca",
   "Ray-lea/Argus",
   "NVIDIA/NOCA",
-  "Koimsurai/Arke",
   "Leonxlnx/cinetic",
+  "Koimsurai/Arke",
   "morluto/rea",
-  "mattpocock/skills",
+  "google/GNM",
   "pingdotgg/t3code",
   "gelenmedya/rustyfiles",
   "BaaRai/ARTEX",
-  "google/GNM",
+  "mattpocock/skills",
   "twobirdsfly/Hentai-Park",
-  "BitterSecurity/Decepticon",
   "debpalash/VoiceStudio",
   "tiann/iDroid",
-  "heygen-com/hyperframes",
-  "shanraisshan/claude-code-best-practice",
   "openhackai/OpenHack",
+  "BitterSecurity/Decepticon",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
   "DietrichGebert/ponytail",
+  "heygen-com/hyperframes",
   "obra/superpowers"
  ],
  "top5": [
   "stablyai/orca",
   "Ray-lea/Argus",
   "NVIDIA/NOCA",
-  "Koimsurai/Arke",
-  "Leonxlnx/cinetic"
+  "Leonxlnx/cinetic",
+  "Koimsurai/Arke"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #17 nextlevelbuilder/ui-ux-pro-max-skill（+4,369 ★）",
+   "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "guid": "Dec 17, 2026 – Dec 23, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill",
+   "pubDate": "Thu, 24 Dec 2026 19:36:23 +0000",
+   "desc": "统计窗口：Dec 17, 2026 – Dec 23, 2026<br>当前排名：#17<br>统计期内新增星：+4,369<br>总星数：168,174<br><a href='https://www.star-history.com/#nextlevelbuilder/ui-ux-pro-max-skill&amp;Date'>Star History 曲线</a> · <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #5 Leonxlnx/cinetic｜前5：orca +19,384 / Argus +11,536 / NOCA +9,657 / Arke +9,006 / cinetic +8,983",
    "link": "https://github.com/Leonxlnx/cinetic",
@@ -722,19 +729,10 @@
    "guid": "Nov 8, 2026 – Nov 14, 2026|new|we-promise/sure",
    "pubDate": "Sun, 15 Nov 2026 19:24:59 +0000",
    "desc": "统计窗口：Nov 8, 2026 – Nov 14, 2026<br>当前排名：#20<br>统计期内新增星：+4,528<br>总星数：15,588<br><a href='https://www.star-history.com/#we-promise/sure&amp;Date'>Star History 曲线</a> · <a href='https://github.com/we-promise/sure'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #12 GoogleChrome/modern-web-guidance-src（+5,108 ★）",
-   "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
-   "guid": "Nov 8, 2026 – Nov 14, 2026|new|GoogleChrome/modern-web-guidance-src",
-   "pubDate": "Sun, 15 Nov 2026 19:24:59 +0000",
-   "desc": "统计窗口：Nov 8, 2026 – Nov 14, 2026<br>当前排名：#12<br>统计期内新增星：+5,108<br>总星数：6,832<br><a href='https://www.star-history.com/#GoogleChrome/modern-web-guidance-src&amp;Date'>Star History 曲线</a> · <a href='https://github.com/GoogleChrome/modern-web-guidance-src'>GitHub</a>"
   }
  ],
- "source_hash": "85ce7a519de23f3f1cd2880c880e83843a79381394b9f207f2c07a2bb6e1c364",
+ "source_hash": "7537764d00d45621d6df707d330845373cea457e9a686a673b31287f8bce4b8f",
  "window_guids": [
-  "Dec 16, 2026 – Dec 22, 2026|new|openhackai/OpenHack",
-  "Dec 16, 2026 – Dec 22, 2026|top5|Leonxlnx/cinetic",
-  "Dec 16, 2026 – Dec 22, 2026|top5|NVIDIA/NOCA"
+  "Dec 17, 2026 – Dec 23, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill"
  ]
 }
