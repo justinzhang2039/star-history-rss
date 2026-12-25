@@ -1,35 +1,70 @@
 {
- "window": "Dec 17, 2026 – Dec 23, 2026",
+ "window": "Dec 18, 2026 – Dec 24, 2026",
  "top20": [
   "stablyai/orca",
-  "Ray-lea/Argus",
+  "walidboulanouar/freefall",
+  "ccch1mneyyy/dsh-Go",
   "NVIDIA/NOCA",
+  "Ray-lea/Argus",
   "Leonxlnx/cinetic",
   "Koimsurai/Arke",
-  "morluto/rea",
   "google/GNM",
+  "morluto/rea",
   "pingdotgg/t3code",
   "gelenmedya/rustyfiles",
   "BaaRai/ARTEX",
   "mattpocock/skills",
-  "twobirdsfly/Hentai-Park",
   "debpalash/VoiceStudio",
-  "tiann/iDroid",
-  "openhackai/OpenHack",
-  "BitterSecurity/Decepticon",
+  "twobirdsfly/Hentai-Park",
   "nextlevelbuilder/ui-ux-pro-max-skill",
-  "DietrichGebert/ponytail",
-  "heygen-com/hyperframes",
-  "obra/superpowers"
+  "openhackai/OpenHack",
+  "tiann/iDroid",
+  "kalil0321/reverse-api-engineer",
+  "BitterSecurity/Decepticon"
  ],
  "top5": [
   "stablyai/orca",
-  "Ray-lea/Argus",
+  "walidboulanouar/freefall",
+  "ccch1mneyyy/dsh-Go",
   "NVIDIA/NOCA",
-  "Leonxlnx/cinetic",
-  "Koimsurai/Arke"
+  "Ray-lea/Argus"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #3 ccch1mneyyy/dsh-Go｜前5：orca +19,380 / freefall +15,658 / dsh-Go +14,280 / NOCA +12,606 / Argus +11,618",
+   "link": "https://github.com/ccch1mneyyy/dsh-Go",
+   "guid": "Dec 18, 2026 – Dec 24, 2026|top5|ccch1mneyyy/dsh-Go",
+   "pubDate": "Fri, 25 Dec 2026 19:23:46 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,380 ★<br>#2 <a href='https://github.com/walidboulanouar/freefall'>walidboulanouar/freefall</a> +15,658 ★<br>#3 <a href='https://github.com/ccch1mneyyy/dsh-Go'>ccch1mneyyy/dsh-Go</a> +14,280 ★ ← 新进<br>#4 <a href='https://github.com/NVIDIA/NOCA'>NVIDIA/NOCA</a> +12,606 ★<br>#5 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,618 ★<br><br>统计窗口：Dec 18, 2026 – Dec 24, 2026<br>当前排名：#3<br>统计期内新增星：+14,280<br>总星数：77,072<br><a href='https://www.star-history.com/#ccch1mneyyy/dsh-Go&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ccch1mneyyy/dsh-Go'>GitHub</a>"
+  },
+  {
+   "title": "🔥 新进前5 #2 walidboulanouar/freefall｜前5：orca +19,380 / freefall +15,658 / dsh-Go +14,280 / NOCA +12,606 / Argus +11,618",
+   "link": "https://github.com/walidboulanouar/freefall",
+   "guid": "Dec 18, 2026 – Dec 24, 2026|top5|walidboulanouar/freefall",
+   "pubDate": "Fri, 25 Dec 2026 19:23:46 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +19,380 ★<br>#2 <a href='https://github.com/walidboulanouar/freefall'>walidboulanouar/freefall</a> +15,658 ★ ← 新进<br>#3 <a href='https://github.com/ccch1mneyyy/dsh-Go'>ccch1mneyyy/dsh-Go</a> +14,280 ★<br>#4 <a href='https://github.com/NVIDIA/NOCA'>NVIDIA/NOCA</a> +12,606 ★<br>#5 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +11,618 ★<br><br>统计窗口：Dec 18, 2026 – Dec 24, 2026<br>当前排名：#2<br>统计期内新增星：+15,658<br>总星数：43,438<br><a href='https://www.star-history.com/#walidboulanouar/freefall&amp;Date'>Star History 曲线</a> · <a href='https://github.com/walidboulanouar/freefall'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 kalil0321/reverse-api-engineer（+4,648 ★）",
+   "link": "https://github.com/kalil0321/reverse-api-engineer",
+   "guid": "Dec 18, 2026 – Dec 24, 2026|new|kalil0321/reverse-api-engineer",
+   "pubDate": "Fri, 25 Dec 2026 19:23:46 +0000",
+   "desc": "统计窗口：Dec 18, 2026 – Dec 24, 2026<br>当前排名：#19<br>统计期内新增星：+4,648<br>总星数：11,053<br><a href='https://www.star-history.com/#kalil0321/reverse-api-engineer&amp;Date'>Star History 曲线</a> · <a href='https://github.com/kalil0321/reverse-api-engineer'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #3 ccch1mneyyy/dsh-Go（+14,280 ★）",
+   "link": "https://github.com/ccch1mneyyy/dsh-Go",
+   "guid": "Dec 18, 2026 – Dec 24, 2026|new|ccch1mneyyy/dsh-Go",
+   "pubDate": "Fri, 25 Dec 2026 19:23:46 +0000",
+   "desc": "统计窗口：Dec 18, 2026 – Dec 24, 2026<br>当前排名：#3<br>统计期内新增星：+14,280<br>总星数：77,072<br><a href='https://www.star-history.com/#ccch1mneyyy/dsh-Go&amp;Date'>Star History 曲线</a> · <a href='https://github.com/ccch1mneyyy/dsh-Go'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #2 walidboulanouar/freefall（+15,658 ★）",
+   "link": "https://github.com/walidboulanouar/freefall",
+   "guid": "Dec 18, 2026 – Dec 24, 2026|new|walidboulanouar/freefall",
+   "pubDate": "Fri, 25 Dec 2026 19:23:46 +0000",
+   "desc": "统计窗口：Dec 18, 2026 – Dec 24, 2026<br>当前排名：#2<br>统计期内新增星：+15,658<br>总星数：43,438<br><a href='https://www.star-history.com/#walidboulanouar/freefall&amp;Date'>Star History 曲线</a> · <a href='https://github.com/walidboulanouar/freefall'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #17 nextlevelbuilder/ui-ux-pro-max-skill（+4,369 ★）",
    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -694,45 +729,14 @@
    "guid": "Nov 10, 2026 – Nov 16, 2026|top5|GoogleChrome/modern-web-guidance-src",
    "pubDate": "Tue, 17 Nov 2026 21:49:51 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +17,492 ★<br>#2 <a href='https://github.com/meta/astryx'>meta/astryx</a> +8,912 ★<br>#3 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,721 ★<br>#4 <a href='https://github.com/GoogleChrome/modern-web-guidance-src'>GoogleChrome/modern-web-guidance-src</a> +6,912 ★ ← 新进<br>#5 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +6,557 ★<br><br>统计窗口：Nov 10, 2026 – Nov 16, 2026<br>当前排名：#4<br>统计期内新增星：+6,912<br>总星数：8,346<br><a href='https://www.star-history.com/#GoogleChrome/modern-web-guidance-src&amp;Date'>Star History 曲线</a> · <a href='https://github.com/GoogleChrome/modern-web-guidance-src'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 Leonxlnx/taste-skill（+4,587 ★）",
-   "link": "https://github.com/Leonxlnx/taste-skill",
-   "guid": "Nov 10, 2026 – Nov 16, 2026|new|Leonxlnx/taste-skill",
-   "pubDate": "Tue, 17 Nov 2026 21:49:51 +0000",
-   "desc": "统计窗口：Nov 10, 2026 – Nov 16, 2026<br>当前排名：#17<br>统计期内新增星：+4,587<br>总星数：117,565<br><a href='https://www.star-history.com/#Leonxlnx/taste-skill&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Leonxlnx/taste-skill'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #10 dream-num/univer（+5,499 ★）",
-   "link": "https://github.com/dream-num/univer",
-   "guid": "Nov 10, 2026 – Nov 16, 2026|new|dream-num/univer",
-   "pubDate": "Tue, 17 Nov 2026 21:49:51 +0000",
-   "desc": "统计窗口：Nov 10, 2026 – Nov 16, 2026<br>当前排名：#10<br>统计期内新增星：+5,499<br>总星数：28,784<br><a href='https://www.star-history.com/#dream-num/univer&amp;Date'>Star History 曲线</a> · <a href='https://github.com/dream-num/univer'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 affaan-m/ECC（+4,473 ★）",
-   "link": "https://github.com/affaan-m/ECC",
-   "guid": "Nov 9, 2026 – Nov 15, 2026|new|affaan-m/ECC",
-   "pubDate": "Mon, 16 Nov 2026 22:57:07 +0000",
-   "desc": "统计窗口：Nov 9, 2026 – Nov 15, 2026<br>当前排名：#20<br>统计期内新增星：+4,473<br>总星数：304,456<br><a href='https://www.star-history.com/#affaan-m/ECC&amp;Date'>Star History 曲线</a> · <a href='https://github.com/affaan-m/ECC'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #5 mattpocock/skills｜前5：rea +19,395 / astryx +13,591 / sherlock +10,850 / t3code +9,406 / skills +6,946",
-   "link": "https://github.com/mattpocock/skills",
-   "guid": "Nov 8, 2026 – Nov 14, 2026|top5|mattpocock/skills",
-   "pubDate": "Sun, 15 Nov 2026 19:24:59 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +19,395 ★<br>#2 <a href='https://github.com/meta/astryx'>meta/astryx</a> +13,591 ★<br>#3 <a href='https://github.com/sherlock-project/sherlock'>sherlock-project/sherlock</a> +10,850 ★<br>#4 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +9,406 ★<br>#5 <a href='https://github.com/mattpocock/skills'>mattpocock/skills</a> +6,946 ★ ← 新进<br><br>统计窗口：Nov 8, 2026 – Nov 14, 2026<br>当前排名：#5<br>统计期内新增星：+6,946<br>总星数：324,898<br><a href='https://www.star-history.com/#mattpocock/skills&amp;Date'>Star History 曲线</a> · <a href='https://github.com/mattpocock/skills'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 we-promise/sure（+4,528 ★）",
-   "link": "https://github.com/we-promise/sure",
-   "guid": "Nov 8, 2026 – Nov 14, 2026|new|we-promise/sure",
-   "pubDate": "Sun, 15 Nov 2026 19:24:59 +0000",
-   "desc": "统计窗口：Nov 8, 2026 – Nov 14, 2026<br>当前排名：#20<br>统计期内新增星：+4,528<br>总星数：15,588<br><a href='https://www.star-history.com/#we-promise/sure&amp;Date'>Star History 曲线</a> · <a href='https://github.com/we-promise/sure'>GitHub</a>"
   }
  ],
- "source_hash": "7537764d00d45621d6df707d330845373cea457e9a686a673b31287f8bce4b8f",
+ "source_hash": "b34c478e081319ee4f93d830f79c28bb8d827a39e14329dcb63b204a129afa71",
  "window_guids": [
-  "Dec 17, 2026 – Dec 23, 2026|new|nextlevelbuilder/ui-ux-pro-max-skill"
+  "Dec 18, 2026 – Dec 24, 2026|new|ccch1mneyyy/dsh-Go",
+  "Dec 18, 2026 – Dec 24, 2026|new|kalil0321/reverse-api-engineer",
+  "Dec 18, 2026 – Dec 24, 2026|new|walidboulanouar/freefall",
+  "Dec 18, 2026 – Dec 24, 2026|top5|ccch1mneyyy/dsh-Go",
+  "Dec 18, 2026 – Dec 24, 2026|top5|walidboulanouar/freefall"
  ]
 }
