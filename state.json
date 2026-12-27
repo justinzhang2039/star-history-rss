@@ -1,35 +1,49 @@
 {
- "window": "Dec 19, 2026 – Dec 25, 2026",
+ "window": "Dec 20, 2026 – Dec 26, 2026",
  "top20": [
   "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
   "NVIDIA/NOCA",
-  "walidboulanouar/freefall",
   "Ray-lea/Argus",
+  "walidboulanouar/freefall",
   "Leonxlnx/cinetic",
   "Koimsurai/Arke",
   "pingdotgg/t3code",
-  "google/GNM",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
   "gelenmedya/rustyfiles",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "nextlevelbuilder/ui-ux-pro-max-skill",
   "kalil0321/reverse-api-engineer",
-  "debpalash/VoiceStudio",
+  "google/GNM",
+  "fursonek/smooth",
   "RxinnotRstar/Rxinns-video-museum",
+  "LewisOrton/tailremote",
+  "debpalash/VoiceStudio",
   "mattpocock/skills",
-  "twobirdsfly/Hentai-Park",
-  "tiann/iDroid",
-  "affaan-m/ECC"
+  "twobirdsfly/Hentai-Park"
  ],
  "top5": [
   "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
   "NVIDIA/NOCA",
-  "walidboulanouar/freefall",
-  "Ray-lea/Argus"
+  "Ray-lea/Argus",
+  "walidboulanouar/freefall"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #17 LewisOrton/tailremote（+5,913 ★）",
+   "link": "https://github.com/LewisOrton/tailremote",
+   "guid": "Dec 20, 2026 – Dec 26, 2026|new|LewisOrton/tailremote",
+   "pubDate": "Sun, 27 Dec 2026 18:31:04 +0000",
+   "desc": "统计窗口：Dec 20, 2026 – Dec 26, 2026<br>当前排名：#17<br>统计期内新增星：+5,913<br>总星数：18,057<br><a href='https://www.star-history.com/#LewisOrton/tailremote&amp;Date'>Star History 曲线</a> · <a href='https://github.com/LewisOrton/tailremote'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #15 fursonek/smooth（+6,963 ★）",
+   "link": "https://github.com/fursonek/smooth",
+   "guid": "Dec 20, 2026 – Dec 26, 2026|new|fursonek/smooth",
+   "pubDate": "Sun, 27 Dec 2026 18:31:04 +0000",
+   "desc": "统计窗口：Dec 20, 2026 – Dec 26, 2026<br>当前排名：#15<br>统计期内新增星：+6,963<br>总星数：8,002<br><a href='https://www.star-history.com/#fursonek/smooth&amp;Date'>Star History 曲线</a> · <a href='https://github.com/fursonek/smooth'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #20 affaan-m/ECC（+4,700 ★）",
    "link": "https://github.com/affaan-m/ECC",
@@ -715,25 +729,11 @@
    "guid": "Nov 12, 2026 – Nov 18, 2026|new|obra/superpowers",
    "pubDate": "Thu, 19 Nov 2026 21:41:26 +0000",
    "desc": "统计窗口：Nov 12, 2026 – Nov 18, 2026<br>当前排名：#9<br>统计期内新增星：+5,373<br>总星数：319,870<br><a href='https://www.star-history.com/#obra/superpowers&amp;Date'>Star History 曲线</a> · <a href='https://github.com/obra/superpowers'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 alibaba/open-code-review（+4,253 ★）",
-   "link": "https://github.com/alibaba/open-code-review",
-   "guid": "Nov 11, 2026 – Nov 17, 2026|new|alibaba/open-code-review",
-   "pubDate": "Wed, 18 Nov 2026 21:29:06 +0000",
-   "desc": "统计窗口：Nov 11, 2026 – Nov 17, 2026<br>当前排名：#20<br>统计期内新增星：+4,253<br>总星数：54,146<br><a href='https://www.star-history.com/#alibaba/open-code-review&amp;Date'>Star History 曲线</a> · <a href='https://github.com/alibaba/open-code-review'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #16 elementalsouls/Claude-BugHunter（+4,478 ★）",
-   "link": "https://github.com/elementalsouls/Claude-BugHunter",
-   "guid": "Nov 11, 2026 – Nov 17, 2026|new|elementalsouls/Claude-BugHunter",
-   "pubDate": "Wed, 18 Nov 2026 21:29:06 +0000",
-   "desc": "统计窗口：Nov 11, 2026 – Nov 17, 2026<br>当前排名：#16<br>统计期内新增星：+4,478<br>总星数：10,968<br><a href='https://www.star-history.com/#elementalsouls/Claude-BugHunter&amp;Date'>Star History 曲线</a> · <a href='https://github.com/elementalsouls/Claude-BugHunter'>GitHub</a>"
   }
  ],
- "source_hash": "1827e3c0d7152a9962ac177587d6863b2f2af88279f7f57d5ccac8a58c0dedf6",
+ "source_hash": "6759f043091d18a5d7d6250fd7438baf478642cadf52e3065a7c0aa482868544",
  "window_guids": [
-  "Dec 19, 2026 – Dec 25, 2026|new|RxinnotRstar/Rxinns-video-museum",
-  "Dec 19, 2026 – Dec 25, 2026|new|affaan-m/ECC"
+  "Dec 20, 2026 – Dec 26, 2026|new|LewisOrton/tailremote",
+  "Dec 20, 2026 – Dec 26, 2026|new|fursonek/smooth"
  ]
 }
