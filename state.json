@@ -1,35 +1,63 @@
 {
- "window": "Dec 20, 2026 – Dec 26, 2026",
+ "window": "Dec 21, 2026 – Dec 27, 2026",
  "top20": [
   "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
-  "NVIDIA/NOCA",
+  "anomalyco/blood",
   "Ray-lea/Argus",
+  "NVIDIA/NOCA",
+  "fursonek/smooth",
   "walidboulanouar/freefall",
-  "Leonxlnx/cinetic",
-  "Koimsurai/Arke",
-  "pingdotgg/t3code",
   "nextlevelbuilder/ui-ux-pro-max-skill",
+  "pingdotgg/t3code",
   "gelenmedya/rustyfiles",
+  "kalil0321/reverse-api-engineer",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "kalil0321/reverse-api-engineer",
-  "google/GNM",
-  "fursonek/smooth",
+  "Koimsurai/Arke",
+  "Leonxlnx/cinetic",
   "RxinnotRstar/Rxinns-video-museum",
   "LewisOrton/tailremote",
-  "debpalash/VoiceStudio",
-  "mattpocock/skills",
-  "twobirdsfly/Hentai-Park"
+  "google/GNM",
+  "Thysrael/Horizon",
+  "BitterSecurity/Decepticon"
  ],
  "top5": [
   "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
-  "NVIDIA/NOCA",
+  "anomalyco/blood",
   "Ray-lea/Argus",
-  "walidboulanouar/freefall"
+  "NVIDIA/NOCA"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #3 anomalyco/blood｜前5：orca +18,440 / dsh-Go +15,081 / blood +14,851 / Argus +10,769 / NOCA +9,819",
+   "link": "https://github.com/anomalyco/blood",
+   "guid": "Dec 21, 2026 – Dec 27, 2026|top5|anomalyco/blood",
+   "pubDate": "Mon, 28 Dec 2026 23:26:52 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +18,440 ★<br>#2 <a href='https://github.com/ccch1mneyyy/dsh-Go'>ccch1mneyyy/dsh-Go</a> +15,081 ★<br>#3 <a href='https://github.com/anomalyco/blood'>anomalyco/blood</a> +14,851 ★ ← 新进<br>#4 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +10,769 ★<br>#5 <a href='https://github.com/NVIDIA/NOCA'>NVIDIA/NOCA</a> +9,819 ★<br><br>统计窗口：Dec 21, 2026 – Dec 27, 2026<br>当前排名：#3<br>统计期内新增星：+14,851<br>总星数：19,514<br><a href='https://www.star-history.com/#anomalyco/blood&amp;Date'>Star History 曲线</a> · <a href='https://github.com/anomalyco/blood'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #20 BitterSecurity/Decepticon（+5,324 ★）",
+   "link": "https://github.com/BitterSecurity/Decepticon",
+   "guid": "Dec 21, 2026 – Dec 27, 2026|new|BitterSecurity/Decepticon",
+   "pubDate": "Mon, 28 Dec 2026 23:26:52 +0000",
+   "desc": "统计窗口：Dec 21, 2026 – Dec 27, 2026<br>当前排名：#20<br>统计期内新增星：+5,324<br>总星数：25,443<br><a href='https://www.star-history.com/#BitterSecurity/Decepticon&amp;Date'>Star History 曲线</a> · <a href='https://github.com/BitterSecurity/Decepticon'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #19 Thysrael/Horizon（+5,707 ★）",
+   "link": "https://github.com/Thysrael/Horizon",
+   "guid": "Dec 21, 2026 – Dec 27, 2026|new|Thysrael/Horizon",
+   "pubDate": "Mon, 28 Dec 2026 23:26:52 +0000",
+   "desc": "统计窗口：Dec 21, 2026 – Dec 27, 2026<br>当前排名：#19<br>统计期内新增星：+5,707<br>总星数：22,453<br><a href='https://www.star-history.com/#Thysrael/Horizon&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Thysrael/Horizon'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #3 anomalyco/blood（+14,851 ★）",
+   "link": "https://github.com/anomalyco/blood",
+   "guid": "Dec 21, 2026 – Dec 27, 2026|new|anomalyco/blood",
+   "pubDate": "Mon, 28 Dec 2026 23:26:52 +0000",
+   "desc": "统计窗口：Dec 21, 2026 – Dec 27, 2026<br>当前排名：#3<br>统计期内新增星：+14,851<br>总星数：19,514<br><a href='https://www.star-history.com/#anomalyco/blood&amp;Date'>Star History 曲线</a> · <a href='https://github.com/anomalyco/blood'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #17 LewisOrton/tailremote（+5,913 ★）",
    "link": "https://github.com/LewisOrton/tailremote",
@@ -701,39 +729,13 @@
    "guid": "Nov 13, 2026 – Nov 19, 2026|new|boykopovar/AnyPS5",
    "pubDate": "Fri, 20 Nov 2026 21:21:49 +0000",
    "desc": "统计窗口：Nov 13, 2026 – Nov 19, 2026<br>当前排名：#13<br>统计期内新增星：+4,674<br>总星数：58,576<br><a href='https://www.star-history.com/#boykopovar/AnyPS5&amp;Date'>Star History 曲线</a> · <a href='https://github.com/boykopovar/AnyPS5'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #4 dream-num/univer｜前5：rea +15,843 / t3code +8,282 / modern-web-guidance-src +6,908 / univer +6,786 / orca +6,641",
-   "link": "https://github.com/dream-num/univer",
-   "guid": "Nov 12, 2026 – Nov 18, 2026|top5|dream-num/univer",
-   "pubDate": "Thu, 19 Nov 2026 21:41:26 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +15,843 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,282 ★<br>#3 <a href='https://github.com/GoogleChrome/modern-web-guidance-src'>GoogleChrome/modern-web-guidance-src</a> +6,908 ★<br>#4 <a href='https://github.com/dream-num/univer'>dream-num/univer</a> +6,786 ★ ← 新进<br>#5 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +6,641 ★<br><br>统计窗口：Nov 12, 2026 – Nov 18, 2026<br>当前排名：#4<br>统计期内新增星：+6,786<br>总星数：29,842<br><a href='https://www.star-history.com/#dream-num/univer&amp;Date'>Star History 曲线</a> · <a href='https://github.com/dream-num/univer'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 milind-soni/OpenMausBot（+4,219 ★）",
-   "link": "https://github.com/milind-soni/OpenMausBot",
-   "guid": "Nov 12, 2026 – Nov 18, 2026|new|milind-soni/OpenMausBot",
-   "pubDate": "Thu, 19 Nov 2026 21:41:26 +0000",
-   "desc": "统计窗口：Nov 12, 2026 – Nov 18, 2026<br>当前排名：#20<br>统计期内新增星：+4,219<br>总星数：25,283<br><a href='https://www.star-history.com/#milind-soni/OpenMausBot&amp;Date'>Star History 曲线</a> · <a href='https://github.com/milind-soni/OpenMausBot'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #18 google-research/paper-orchestra（+4,425 ★）",
-   "link": "https://github.com/google-research/paper-orchestra",
-   "guid": "Nov 12, 2026 – Nov 18, 2026|new|google-research/paper-orchestra",
-   "pubDate": "Thu, 19 Nov 2026 21:41:26 +0000",
-   "desc": "统计窗口：Nov 12, 2026 – Nov 18, 2026<br>当前排名：#18<br>统计期内新增星：+4,425<br>总星数：4,041<br><a href='https://www.star-history.com/#google-research/paper-orchestra&amp;Date'>Star History 曲线</a> · <a href='https://github.com/google-research/paper-orchestra'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #9 obra/superpowers（+5,373 ★）",
-   "link": "https://github.com/obra/superpowers",
-   "guid": "Nov 12, 2026 – Nov 18, 2026|new|obra/superpowers",
-   "pubDate": "Thu, 19 Nov 2026 21:41:26 +0000",
-   "desc": "统计窗口：Nov 12, 2026 – Nov 18, 2026<br>当前排名：#9<br>统计期内新增星：+5,373<br>总星数：319,870<br><a href='https://www.star-history.com/#obra/superpowers&amp;Date'>Star History 曲线</a> · <a href='https://github.com/obra/superpowers'>GitHub</a>"
   }
  ],
- "source_hash": "6759f043091d18a5d7d6250fd7438baf478642cadf52e3065a7c0aa482868544",
+ "source_hash": "156782196a77fc0d6a35041149ade82ea0440e37f4f5cd7c61a1eb1c1d4a35c2",
  "window_guids": [
-  "Dec 20, 2026 – Dec 26, 2026|new|LewisOrton/tailremote",
-  "Dec 20, 2026 – Dec 26, 2026|new|fursonek/smooth"
+  "Dec 21, 2026 – Dec 27, 2026|new|BitterSecurity/Decepticon",
+  "Dec 21, 2026 – Dec 27, 2026|new|Thysrael/Horizon",
+  "Dec 21, 2026 – Dec 27, 2026|new|anomalyco/blood",
+  "Dec 21, 2026 – Dec 27, 2026|top5|anomalyco/blood"
  ]
 }
