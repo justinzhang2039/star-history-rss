@@ -1,35 +1,49 @@
 {
- "window": "Dec 21, 2026 – Dec 27, 2026",
+ "window": "Dec 22, 2026 – Dec 28, 2026",
  "top20": [
   "stablyai/orca",
-  "ccch1mneyyy/dsh-Go",
   "anomalyco/blood",
-  "Ray-lea/Argus",
-  "NVIDIA/NOCA",
+  "ccch1mneyyy/dsh-Go",
   "fursonek/smooth",
-  "walidboulanouar/freefall",
+  "Ray-lea/Argus",
   "nextlevelbuilder/ui-ux-pro-max-skill",
   "pingdotgg/t3code",
-  "gelenmedya/rustyfiles",
   "kalil0321/reverse-api-engineer",
   "morluto/rea",
   "BaaRai/ARTEX",
-  "Koimsurai/Arke",
-  "Leonxlnx/cinetic",
+  "gelenmedya/rustyfiles",
+  "walidboulanouar/freefall",
   "RxinnotRstar/Rxinns-video-museum",
-  "LewisOrton/tailremote",
-  "google/GNM",
+  "NVIDIA/NOCA",
+  "Koimsurai/Arke",
   "Thysrael/Horizon",
-  "BitterSecurity/Decepticon"
+  "BitterSecurity/Decepticon",
+  "Panniantong/Agent-Reach",
+  "LewisOrton/tailremote",
+  "Leonxlnx/cinetic"
  ],
  "top5": [
   "stablyai/orca",
-  "ccch1mneyyy/dsh-Go",
   "anomalyco/blood",
-  "Ray-lea/Argus",
-  "NVIDIA/NOCA"
+  "ccch1mneyyy/dsh-Go",
+  "fursonek/smooth",
+  "Ray-lea/Argus"
  ],
  "items": [
+  {
+   "title": "🔥 新进前5 #4 fursonek/smooth｜前5：orca +18,402 / blood +18,061 / dsh-Go +14,985 / smooth +11,144 / Argus +10,843",
+   "link": "https://github.com/fursonek/smooth",
+   "guid": "Dec 22, 2026 – Dec 28, 2026|top5|fursonek/smooth",
+   "pubDate": "Tue, 29 Dec 2026 20:53:35 +0000",
+   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +18,402 ★<br>#2 <a href='https://github.com/anomalyco/blood'>anomalyco/blood</a> +18,061 ★<br>#3 <a href='https://github.com/ccch1mneyyy/dsh-Go'>ccch1mneyyy/dsh-Go</a> +14,985 ★<br>#4 <a href='https://github.com/fursonek/smooth'>fursonek/smooth</a> +11,144 ★ ← 新进<br>#5 <a href='https://github.com/Ray-lea/Argus'>Ray-lea/Argus</a> +10,843 ★<br><br>统计窗口：Dec 22, 2026 – Dec 28, 2026<br>当前排名：#4<br>统计期内新增星：+11,144<br>总星数：10,448<br><a href='https://www.star-history.com/#fursonek/smooth&amp;Date'>Star History 曲线</a> · <a href='https://github.com/fursonek/smooth'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 Panniantong/Agent-Reach（+6,582 ★）",
+   "link": "https://github.com/Panniantong/Agent-Reach",
+   "guid": "Dec 22, 2026 – Dec 28, 2026|new|Panniantong/Agent-Reach",
+   "pubDate": "Tue, 29 Dec 2026 20:53:35 +0000",
+   "desc": "统计窗口：Dec 22, 2026 – Dec 28, 2026<br>当前排名：#18<br>统计期内新增星：+6,582<br>总星数：128,427<br><a href='https://www.star-history.com/#Panniantong/Agent-Reach&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Panniantong/Agent-Reach'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #3 anomalyco/blood｜前5：orca +18,440 / dsh-Go +15,081 / blood +14,851 / Argus +10,769 / NOCA +9,819",
    "link": "https://github.com/anomalyco/blood",
@@ -715,27 +729,11 @@
    "guid": "Nov 13, 2026 – Nov 19, 2026|top5|elementalsouls/Claude-BugHunter",
    "pubDate": "Fri, 20 Nov 2026 21:21:49 +0000",
    "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +15,015 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,164 ★<br>#3 <a href='https://github.com/elementalsouls/Claude-BugHunter'>elementalsouls/Claude-BugHunter</a> +7,405 ★ ← 新进<br>#4 <a href='https://github.com/dream-num/univer'>dream-num/univer</a> +7,098 ★<br>#5 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +6,644 ★<br><br>统计窗口：Nov 13, 2026 – Nov 19, 2026<br>当前排名：#3<br>统计期内新增星：+7,405<br>总星数：13,770<br><a href='https://www.star-history.com/#elementalsouls/Claude-BugHunter&amp;Date'>Star History 曲线</a> · <a href='https://github.com/elementalsouls/Claude-BugHunter'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #18 Tencent/LoopForge（+4,510 ★）",
-   "link": "https://github.com/Tencent/LoopForge",
-   "guid": "Nov 13, 2026 – Nov 19, 2026|new|Tencent/LoopForge",
-   "pubDate": "Fri, 20 Nov 2026 21:21:49 +0000",
-   "desc": "统计窗口：Nov 13, 2026 – Nov 19, 2026<br>当前排名：#18<br>统计期内新增星：+4,510<br>总星数：5,243<br><a href='https://www.star-history.com/#Tencent/LoopForge&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Tencent/LoopForge'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #13 boykopovar/AnyPS5（+4,674 ★）",
-   "link": "https://github.com/boykopovar/AnyPS5",
-   "guid": "Nov 13, 2026 – Nov 19, 2026|new|boykopovar/AnyPS5",
-   "pubDate": "Fri, 20 Nov 2026 21:21:49 +0000",
-   "desc": "统计窗口：Nov 13, 2026 – Nov 19, 2026<br>当前排名：#13<br>统计期内新增星：+4,674<br>总星数：58,576<br><a href='https://www.star-history.com/#boykopovar/AnyPS5&amp;Date'>Star History 曲线</a> · <a href='https://github.com/boykopovar/AnyPS5'>GitHub</a>"
   }
  ],
- "source_hash": "156782196a77fc0d6a35041149ade82ea0440e37f4f5cd7c61a1eb1c1d4a35c2",
+ "source_hash": "f95906c1392488477c08d92c3035a369d866e29702308936d7b5cd97602a98d2",
  "window_guids": [
-  "Dec 21, 2026 – Dec 27, 2026|new|BitterSecurity/Decepticon",
-  "Dec 21, 2026 – Dec 27, 2026|new|Thysrael/Horizon",
-  "Dec 21, 2026 – Dec 27, 2026|new|anomalyco/blood",
-  "Dec 21, 2026 – Dec 27, 2026|top5|anomalyco/blood"
+  "Dec 22, 2026 – Dec 28, 2026|new|Panniantong/Agent-Reach",
+  "Dec 22, 2026 – Dec 28, 2026|top5|fursonek/smooth"
  ]
 }
