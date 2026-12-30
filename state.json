@@ -1,35 +1,49 @@
 {
- "window": "Dec 22, 2026 – Dec 28, 2026",
+ "window": "Dec 23, 2026 – Dec 29, 2026",
  "top20": [
-  "stablyai/orca",
   "anomalyco/blood",
+  "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
   "fursonek/smooth",
   "Ray-lea/Argus",
-  "nextlevelbuilder/ui-ux-pro-max-skill",
-  "pingdotgg/t3code",
-  "kalil0321/reverse-api-engineer",
-  "morluto/rea",
   "BaaRai/ARTEX",
+  "pingdotgg/t3code",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
+  "morluto/rea",
+  "BitterSecurity/Decepticon",
+  "Thysrael/Horizon",
+  "Panniantong/Agent-Reach",
   "gelenmedya/rustyfiles",
+  "Koimsurai/Arke",
+  "kalil0321/reverse-api-engineer",
+  "0x0funky/agent-sprite-forge",
+  "HeyPuter/everything",
   "walidboulanouar/freefall",
   "RxinnotRstar/Rxinns-video-museum",
-  "NVIDIA/NOCA",
-  "Koimsurai/Arke",
-  "Thysrael/Horizon",
-  "BitterSecurity/Decepticon",
-  "Panniantong/Agent-Reach",
-  "LewisOrton/tailremote",
-  "Leonxlnx/cinetic"
+  "LewisOrton/tailremote"
  ],
  "top5": [
-  "stablyai/orca",
   "anomalyco/blood",
+  "stablyai/orca",
   "ccch1mneyyy/dsh-Go",
   "fursonek/smooth",
   "Ray-lea/Argus"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #17 HeyPuter/everything（+6,884 ★）",
+   "link": "https://github.com/HeyPuter/everything",
+   "guid": "Dec 23, 2026 – Dec 29, 2026|new|HeyPuter/everything",
+   "pubDate": "Wed, 30 Dec 2026 20:20:19 +0000",
+   "desc": "统计窗口：Dec 23, 2026 – Dec 29, 2026<br>当前排名：#17<br>统计期内新增星：+6,884<br>总星数：18,658<br><a href='https://www.star-history.com/#HeyPuter/everything&amp;Date'>Star History 曲线</a> · <a href='https://github.com/HeyPuter/everything'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #16 0x0funky/agent-sprite-forge（+6,915 ★）",
+   "link": "https://github.com/0x0funky/agent-sprite-forge",
+   "guid": "Dec 23, 2026 – Dec 29, 2026|new|0x0funky/agent-sprite-forge",
+   "pubDate": "Wed, 30 Dec 2026 20:20:19 +0000",
+   "desc": "统计窗口：Dec 23, 2026 – Dec 29, 2026<br>当前排名：#16<br>统计期内新增星：+6,915<br>总星数：14,527<br><a href='https://www.star-history.com/#0x0funky/agent-sprite-forge&amp;Date'>Star History 曲线</a> · <a href='https://github.com/0x0funky/agent-sprite-forge'>GitHub</a>"
+  },
   {
    "title": "🔥 新进前5 #4 fursonek/smooth｜前5：orca +18,402 / blood +18,061 / dsh-Go +14,985 / smooth +11,144 / Argus +10,843",
    "link": "https://github.com/fursonek/smooth",
@@ -715,25 +729,11 @@
    "guid": "Nov 14, 2026 – Nov 20, 2026|new|Nutlope/hallmark",
    "pubDate": "Sat, 21 Nov 2026 20:10:19 +0000",
    "desc": "统计窗口：Nov 14, 2026 – Nov 20, 2026<br>当前排名：#20<br>统计期内新增星：+4,194<br>总星数：58,933<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #17 nexu-io/openmotion（+4,402 ★）",
-   "link": "https://github.com/nexu-io/openmotion",
-   "guid": "Nov 14, 2026 – Nov 20, 2026|new|nexu-io/openmotion",
-   "pubDate": "Sat, 21 Nov 2026 20:10:19 +0000",
-   "desc": "统计窗口：Nov 14, 2026 – Nov 20, 2026<br>当前排名：#17<br>统计期内新增星：+4,402<br>总星数：14,558<br><a href='https://www.star-history.com/#nexu-io/openmotion&amp;Date'>Star History 曲线</a> · <a href='https://github.com/nexu-io/openmotion'>GitHub</a>"
-  },
-  {
-   "title": "🔥 新进前5 #3 elementalsouls/Claude-BugHunter｜前5：rea +15,015 / t3code +8,164 / Claude-BugHunter +7,405 / univer +7,098 / orca +6,644",
-   "link": "https://github.com/elementalsouls/Claude-BugHunter",
-   "guid": "Nov 13, 2026 – Nov 19, 2026|top5|elementalsouls/Claude-BugHunter",
-   "pubDate": "Fri, 20 Nov 2026 21:21:49 +0000",
-   "desc": "当前前5（统计期内新增星）：<br>#1 <a href='https://github.com/morluto/rea'>morluto/rea</a> +15,015 ★<br>#2 <a href='https://github.com/pingdotgg/t3code'>pingdotgg/t3code</a> +8,164 ★<br>#3 <a href='https://github.com/elementalsouls/Claude-BugHunter'>elementalsouls/Claude-BugHunter</a> +7,405 ★ ← 新进<br>#4 <a href='https://github.com/dream-num/univer'>dream-num/univer</a> +7,098 ★<br>#5 <a href='https://github.com/stablyai/orca'>stablyai/orca</a> +6,644 ★<br><br>统计窗口：Nov 13, 2026 – Nov 19, 2026<br>当前排名：#3<br>统计期内新增星：+7,405<br>总星数：13,770<br><a href='https://www.star-history.com/#elementalsouls/Claude-BugHunter&amp;Date'>Star History 曲线</a> · <a href='https://github.com/elementalsouls/Claude-BugHunter'>GitHub</a>"
   }
  ],
- "source_hash": "f95906c1392488477c08d92c3035a369d866e29702308936d7b5cd97602a98d2",
+ "source_hash": "e6c78fc51048a555ac57e570a49ae6eea9e4d4b1bf0ff7fa28a548868c2d9fd9",
  "window_guids": [
-  "Dec 22, 2026 – Dec 28, 2026|new|Panniantong/Agent-Reach",
-  "Dec 22, 2026 – Dec 28, 2026|top5|fursonek/smooth"
+  "Dec 23, 2026 – Dec 29, 2026|new|0x0funky/agent-sprite-forge",
+  "Dec 23, 2026 – Dec 29, 2026|new|HeyPuter/everything"
  ]
 }
