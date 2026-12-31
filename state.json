@@ -1,35 +1,49 @@
 {
- "window": "Dec 23, 2026 – Dec 29, 2026",
+ "window": "Dec 24, 2026 – Dec 30, 2026",
  "top20": [
   "anomalyco/blood",
   "stablyai/orca",
-  "ccch1mneyyy/dsh-Go",
   "fursonek/smooth",
+  "ccch1mneyyy/dsh-Go",
   "Ray-lea/Argus",
+  "BitterSecurity/Decepticon",
   "BaaRai/ARTEX",
   "pingdotgg/t3code",
-  "nextlevelbuilder/ui-ux-pro-max-skill",
   "morluto/rea",
-  "BitterSecurity/Decepticon",
-  "Thysrael/Horizon",
   "Panniantong/Agent-Reach",
-  "gelenmedya/rustyfiles",
-  "Koimsurai/Arke",
-  "kalil0321/reverse-api-engineer",
   "0x0funky/agent-sprite-forge",
+  "Thysrael/Horizon",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
+  "Koimsurai/Arke",
+  "gelenmedya/rustyfiles",
   "HeyPuter/everything",
+  "kalil0321/reverse-api-engineer",
+  "mattpocock/skills",
   "walidboulanouar/freefall",
-  "RxinnotRstar/Rxinns-video-museum",
-  "LewisOrton/tailremote"
+  "cursor/plugins"
  ],
  "top5": [
   "anomalyco/blood",
   "stablyai/orca",
-  "ccch1mneyyy/dsh-Go",
   "fursonek/smooth",
+  "ccch1mneyyy/dsh-Go",
   "Ray-lea/Argus"
  ],
  "items": [
+  {
+   "title": "🆕 新进榜单 Top20 #20 cursor/plugins（+5,935 ★）",
+   "link": "https://github.com/cursor/plugins",
+   "guid": "Dec 24, 2026 – Dec 30, 2026|new|cursor/plugins",
+   "pubDate": "Thu, 31 Dec 2026 20:37:37 +0000",
+   "desc": "统计窗口：Dec 24, 2026 – Dec 30, 2026<br>当前排名：#20<br>统计期内新增星：+5,935<br>总星数：32,202<br><a href='https://www.star-history.com/#cursor/plugins&amp;Date'>Star History 曲线</a> · <a href='https://github.com/cursor/plugins'>GitHub</a>"
+  },
+  {
+   "title": "🆕 新进榜单 Top20 #18 mattpocock/skills（+6,640 ★）",
+   "link": "https://github.com/mattpocock/skills",
+   "guid": "Dec 24, 2026 – Dec 30, 2026|new|mattpocock/skills",
+   "pubDate": "Thu, 31 Dec 2026 20:37:37 +0000",
+   "desc": "统计窗口：Dec 24, 2026 – Dec 30, 2026<br>当前排名：#18<br>统计期内新增星：+6,640<br>总星数：362,032<br><a href='https://www.star-history.com/#mattpocock/skills&amp;Date'>Star History 曲线</a> · <a href='https://github.com/mattpocock/skills'>GitHub</a>"
+  },
   {
    "title": "🆕 新进榜单 Top20 #17 HeyPuter/everything（+6,884 ★）",
    "link": "https://github.com/HeyPuter/everything",
@@ -715,25 +729,11 @@
    "guid": "Nov 15, 2026 – Nov 21, 2026|new|firecrawl/firecrawl",
    "pubDate": "Sun, 22 Nov 2026 20:24:56 +0000",
    "desc": "统计窗口：Nov 15, 2026 – Nov 21, 2026<br>当前排名：#15<br>统计期内新增星：+4,761<br>总星数：206,760<br><a href='https://www.star-history.com/#firecrawl/firecrawl&amp;Date'>Star History 曲线</a> · <a href='https://github.com/firecrawl/firecrawl'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #4 erkamyaman/rust-anything（+7,585 ★）",
-   "link": "https://github.com/erkamyaman/rust-anything",
-   "guid": "Nov 15, 2026 – Nov 21, 2026|new|erkamyaman/rust-anything",
-   "pubDate": "Sun, 22 Nov 2026 20:24:56 +0000",
-   "desc": "统计窗口：Nov 15, 2026 – Nov 21, 2026<br>当前排名：#4<br>统计期内新增星：+7,585<br>总星数：7,202<br><a href='https://www.star-history.com/#erkamyaman/rust-anything&amp;Date'>Star History 曲线</a> · <a href='https://github.com/erkamyaman/rust-anything'>GitHub</a>"
-  },
-  {
-   "title": "🆕 新进榜单 Top20 #20 Nutlope/hallmark（+4,194 ★）",
-   "link": "https://github.com/Nutlope/hallmark",
-   "guid": "Nov 14, 2026 – Nov 20, 2026|new|Nutlope/hallmark",
-   "pubDate": "Sat, 21 Nov 2026 20:10:19 +0000",
-   "desc": "统计窗口：Nov 14, 2026 – Nov 20, 2026<br>当前排名：#20<br>统计期内新增星：+4,194<br>总星数：58,933<br><a href='https://www.star-history.com/#Nutlope/hallmark&amp;Date'>Star History 曲线</a> · <a href='https://github.com/Nutlope/hallmark'>GitHub</a>"
   }
  ],
- "source_hash": "e6c78fc51048a555ac57e570a49ae6eea9e4d4b1bf0ff7fa28a548868c2d9fd9",
+ "source_hash": "6d350fe83e4d4daafc8eec99facc0f6d064a0356a1367da64fdb1f24e35bae10",
  "window_guids": [
-  "Dec 23, 2026 – Dec 29, 2026|new|0x0funky/agent-sprite-forge",
-  "Dec 23, 2026 – Dec 29, 2026|new|HeyPuter/everything"
+  "Dec 24, 2026 – Dec 30, 2026|new|cursor/plugins",
+  "Dec 24, 2026 – Dec 30, 2026|new|mattpocock/skills"
  ]
 }
