@@ -1,5 +1,5 @@
 {
- "window": "Dec 24, 2026 – Dec 30, 2026",
+ "window": "Dec 25, 2026 – Dec 31, 2026",
  "top20": [
   "anomalyco/blood",
   "stablyai/orca",
@@ -8,19 +8,19 @@
   "Ray-lea/Argus",
   "BitterSecurity/Decepticon",
   "BaaRai/ARTEX",
-  "pingdotgg/t3code",
-  "morluto/rea",
-  "Panniantong/Agent-Reach",
   "0x0funky/agent-sprite-forge",
+  "morluto/rea",
+  "pingdotgg/t3code",
+  "Panniantong/Agent-Reach",
+  "HeyPuter/everything",
   "Thysrael/Horizon",
-  "nextlevelbuilder/ui-ux-pro-max-skill",
   "Koimsurai/Arke",
   "gelenmedya/rustyfiles",
-  "HeyPuter/everything",
   "kalil0321/reverse-api-engineer",
+  "nextlevelbuilder/ui-ux-pro-max-skill",
   "mattpocock/skills",
-  "walidboulanouar/freefall",
-  "cursor/plugins"
+  "cursor/plugins",
+  "walidboulanouar/freefall"
  ],
  "top5": [
   "anomalyco/blood",
@@ -731,9 +731,6 @@
    "desc": "统计窗口：Nov 15, 2026 – Nov 21, 2026<br>当前排名：#15<br>统计期内新增星：+4,761<br>总星数：206,760<br><a href='https://www.star-history.com/#firecrawl/firecrawl&amp;Date'>Star History 曲线</a> · <a href='https://github.com/firecrawl/firecrawl'>GitHub</a>"
   }
  ],
- "source_hash": "6d350fe83e4d4daafc8eec99facc0f6d064a0356a1367da64fdb1f24e35bae10",
- "window_guids": [
-  "Dec 24, 2026 – Dec 30, 2026|new|cursor/plugins",
-  "Dec 24, 2026 – Dec 30, 2026|new|mattpocock/skills"
- ]
+ "source_hash": "22bfb79f9ef9c41514649d9cac319bcba8bc4f94ae3c01877f2ddbeb5daa752c",
+ "window_guids": []
 }
