@@ -22,9 +22,18 @@
   "4380",
   "4397",
   "4459",
-  "4465"
+  "4465",
+  "4467"
  ],
  "items": [
+  {
+   "title": "🆕 Kettu",
+   "link": "https://fuliba123.com/sites/4467.html",
+   "guid": "fuliba123-site-4467",
+   "pubDate": "Sat, 02 Jan 2027 07:27:19 +0000",
+   "desc": "<strong>Kettu</strong><br>运行 Claude Code、Codex、OpenCode、Pi 等 52 款编码 Agent<br><br>🔗 外部链接：<a href='https://kettu.sh/i/AU3FXXQA'>https://kettu.sh/i/AU3FXXQA</a><br>📄 详情页面：<a href='https://fuliba123.com/sites/4467.html'>https://fuliba123.com/sites/4467.html</a>",
+   "discovered_at": "2027-01-02T07:27:19.569811+00:00"
+  },
   {
    "title": "🆕 ego(lite)",
    "link": "https://fuliba123.com/sites/4465.html",
@@ -210,6 +219,6 @@
    "discovered_at": "2026-11-12T00:18:31.060637+00:00"
   }
  ],
- "last_fetch": "2027-01-01T20:44:45.250738+00:00",
+ "last_fetch": "2027-01-02T07:27:19.569811+00:00",
  "seeded_count": 20
 }
